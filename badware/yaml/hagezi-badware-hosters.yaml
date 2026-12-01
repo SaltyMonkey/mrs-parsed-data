@@ -7,6 +7,7 @@ payload:
   - +.000webapp.com
   - +.000webhost.com
   - +.000webhost.info
+  - +.000webhostapp.com
   - +.00author.com
   - +.00freehost.com
   - +.00freeweb.com
@@ -450,6 +451,7 @@ payload:
   - +.cyberfight.de
   - +.cz.cc
   - +.cz.gp
+  - +.czweb.org
   - +.d.gp
   - +.d3l.de
   - +.da.cx
@@ -648,6 +650,7 @@ payload:
   - +.gearhostpreview.com
   - +.genblogger.com
   - +.getenjoyment.net
+  - +.getfile.biz
   - +.getresponsesite.com
   - +.gg123.vip
   - +.gilde.in
@@ -691,6 +694,7 @@ payload:
   - +.hostfree.pw
   - +.hostingersite.com
   - +.hostingsiteforfree.com
+  - +.hostland.pro
   - +.hot.lc
   - +.hotfile.com
   - +.hotshare.net
@@ -731,6 +735,7 @@ payload:
   - +.inbox24.net
   - +.inbox24.org
   - +.infinityfree.me
+  - +.infinityfree.net
   - +.infinityfreeapp.com
   - +.info-com.de
   - +.info-home.de
@@ -1209,7 +1214,6 @@ payload:
   - +.totalh.net
   - +.toutbox.fr
   - +.tr.gp
-  - +.trackfinanceworld.com
   - +.transfer.sh
   - +.trend.in
   - +.tribalpages.com
