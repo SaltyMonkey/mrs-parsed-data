@@ -135,6 +135,7 @@ payload:
   - +.autoipset.com
   - +.autumnhillsapts.com
   - +.avandns.com
+  - +.avrupa-atakoy.com
   - +.avrupa-koru.com
   - +.avrupaatakoy.com
   - +.awiki.org
@@ -735,7 +736,6 @@ payload:
   - +.from-wy.com
   - +.ftp.sh
   - +.ftp1.biz
-  - +.ftp21.net
   - +.ftpaccess.cc
   - +.ftpserver.biz
   - +.fuettertdasnetz.de
@@ -1517,6 +1517,7 @@ payload:
   - +.redirectme.net
   - +.redundantdns.com
   - +.reijn.org
+  - +.remoteaccess.me
   - +.remotecam.nu
   - +.remotewire.net
   - +.resolve.bar
