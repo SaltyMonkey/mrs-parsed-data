@@ -3,7 +3,6 @@ payload:
   - +.00wd00.com
   - +.0ff.space
   - +.0fff.top
-  - +.0w0.kr
   - +.0x15lab.net
   - +.0x3c.pl
   - +.0xdd.org.ru
@@ -22,6 +21,7 @@ payload:
   - +.23.illuminati.org
   - +.23.social
   - +.2ch.org
+  - +.2nd.uchiskey.com
   - +.316room.com
   - +.333thats33s.cc
   - +.338338.xyz
@@ -31,9 +31,10 @@ payload:
   - +.39sounds.net
   - +.3dp.chat
   - +.3rdwall.net
-  - +.41020.social
+  - +.3zi.ru
   - +.433.world
   - +.45sukey.com
+  - +.4bear.com
   - +.4cdn.org
   - +.4chan.org
   - +.4channel.org
@@ -92,7 +93,6 @@ payload:
   - +.actu.blois.fr
   - +.addlive.io
   - +.adforward.org
-  - +.adlsolarpunk.net
   - +.adrianrguez.net
   - +.ads-twitter.com
   - +.adtech.life
@@ -111,7 +111,6 @@ payload:
   - +.agora-thinktanks.social
   - +.agora.energieincomune.com
   - +.agray-box.net
-  - +.ahsocial.ar
   - +.aicekey.net
   - +.aikido.social
   - +.ailbhean.co-shaoghal.net
@@ -121,6 +120,7 @@ payload:
   - +.airhornbot.com
   - +.aisky.no-name.click
   - +.aisler.social
+  - +.aisocial.au
   - +.ajtaci.club
   - +.ak.angelstrapped.com
   - +.ak.auriga.dev
@@ -132,18 +132,17 @@ payload:
   - +.akari-network.jp
   - +.akasa.red
   - +.akiba.party
-  - +.akikomo.xsns.jp
   - +.akk.novalug.org
   - +.akko.chir.rs
   - +.akko.lightnovel-dungeon.de
   - +.akkoma.ascyltos.social
-  - +.akkoma.flyerdonut.net
   - +.akkoma.moemoekyun.top
   - +.akkoma.noellabo.jp
   - +.akkoma.tomkrizan.com
   - +.akolades.com
   - +.alaskan.social
   - +.albopop.it
+  - +.alcatir.com
   - +.alentours.cc
   - +.aleph.land
   - +.alerts.shilohnewark.org
@@ -153,7 +152,6 @@ payload:
   - +.alicia.dpdns.org
   - +.alico.nexus
   - +.alicorn.space
-  - +.alien.insurrection.tech
   - +.alien.top
   - +.alive.bar
   - +.allav.me
@@ -166,6 +164,7 @@ payload:
   - +.alpaka.garden
   - +.alpaka.social
   - +.alquimidia.cc
+  - +.alt-f4.sk
   - +.alteholz.social
   - +.altgag.net
   - +.altmedia.house
@@ -185,7 +184,6 @@ payload:
   - +.anarchism.space
   - +.anarchist.nexus
   - +.anarchy.tube
-  - +.anarkey.xennippon.net
   - +.anarres.family
   - +.anarshy.social
   - +.and.farewell.my
@@ -209,7 +207,6 @@ payload:
   - +.anti-social.online
   - +.anticapitalist.party
   - +.anticapitalista.it
-  - +.antifat32.org
   - +.antimatter.im
   - +.antisocial.science
   - +.anubeloredelana.art
@@ -219,6 +216,7 @@ payload:
   - +.aoir.social
   - +.ap.fruity.website
   - +.ap.ketsuben.red
+  - +.ap.sadboi.xyz
   - +.aperi.tube
   - +.apertatube.net
   - +.api-dev.rabotaem.app
@@ -231,6 +229,7 @@ payload:
   - +.arc-a-7-cordes.fr
   - +.archaeo.social
   - +.ard.social
+  - +.arjenwiersma.nl
   - +.arkm.social
   - +.armpit.space
   - +.arram.senta-la.cloud
@@ -248,7 +247,6 @@ payload:
   - +.artsio.com
   - +.artsocial.boston
   - +.arvr.social
-  - +.arxkey.xyz
   - +.asamblea.social
   - +.aschaffenburg.social
   - +.ascy.mooo.com
@@ -288,6 +286,7 @@ payload:
   - +.autonomous.zone
   - +.autonomy.tube
   - +.avalatte.kr
+  - +.avali.social
   - +.avgeek.social
   - +.avision-it.social
   - +.avone.me
@@ -321,7 +320,6 @@ payload:
   - +.babblebox.net
   - +.babka.social
   - +.babyfurs.social
-  - +.babyhollywood.social
   - +.backend.newsmast.org
   - +.baconworks.social
   - +.bad.posts.gallery
@@ -348,7 +346,6 @@ payload:
   - +.basilisk.gallery
   - +.bastodon.bida.im
   - +.batchats.net
-  - +.bath.social
   - +.batsense.net
   - +.batyrbloc.org
   - +.bauphysik.social
@@ -396,13 +393,13 @@ payload:
   - +.besties.house
   - +.beta.stacky.social
   - +.better.boston
+  - +.bettercities.top
   - +.bewegung.social
   - +.beyermatthias.de
   - +.beyondgender.social
   - +.beyondwatts.social
   - +.bfed.uk
   - +.bgempire.net
-  - +.bibleforlife.uk
   - +.bibliodiversidade.club
   - +.bideoteka.eus
   - +.bidule.menf.in
@@ -427,13 +424,12 @@ payload:
   - +.birds.town
   - +.biscuit.town
   - +.bitbang.social
-  - +.bitcointv.com
   - +.bitlyfool.us
   - +.bits.social
   - +.bizographics.com
+  - +.bla.calut.fr
   - +.black.len-q-phantom.stream
   - +.blackqueer.life
-  - +.blackrock.city
   - +.blackshuck.net
   - +.blacktwitter.io
   - +.blahaj.love
@@ -458,6 +454,7 @@ payload:
   - +.blog.anghenfil.de
   - +.blog.artificial-ryan.us
   - +.blog.avner.us
+  - +.blog.bastii.nohost.me
   - +.blog.bendaplomb.ca
   - +.blog.bitcast.info
   - +.blog.blackquill.cc
@@ -465,7 +462,6 @@ payload:
   - +.blog.brwinow.gmina.pl
   - +.blog.bunk.computer
   - +.blog.byl.fr
-  - +.blog.chikim.com
   - +.blog.cjeller.site
   - +.blog.de-lacom.be
   - +.blog.demorose.me
@@ -473,6 +469,7 @@ payload:
   - +.blog.durehed.se
   - +.blog.dwickham.me.uk
   - +.blog.entropie.is
+  - +.blog.enxada.pt
   - +.blog.eunach.scot
   - +.blog.foundmediaarchive.com
   - +.blog.foxylo.xyz
@@ -482,7 +479,6 @@ payload:
   - +.blog.gaza.onl
   - +.blog.gemnoc.ca
   - +.blog.gerontopilot.de
-  - +.blog.harmonyfour.com
   - +.blog.heartade.dev
   - +.blog.hilltown.studio
   - +.blog.hllcn.xyz
@@ -493,7 +489,6 @@ payload:
   - +.blog.jifish.co.uk
   - +.blog.jink.host
   - +.blog.kahvi.ninja
-  - +.blog.kicou.info
   - +.blog.kitties.gay
   - +.blog.kobold-cave.eu
   - +.blog.kuba-orlik.name
@@ -501,9 +496,11 @@ payload:
   - +.blog.liberta.vip
   - +.blog.librescrum.org
   - +.blog.lindegard.xyz
+  - +.blog.linuxrelated.de
   - +.blog.luismarques.me
   - +.blog.mbe.tv
   - +.blog.meghadeep.com
+  - +.blog.michaeldileo.org
   - +.blog.morschel.org
   - +.blog.nachitima.com
   - +.blog.nanoshinono.me
@@ -517,16 +514,19 @@ payload:
   - +.blog.potetserver.no
   - +.blog.radmin.live
   - +.blog.raindog.de
+  - +.blog.realityinexile.com
   - +.blog.rollenspiel.monster
+  - +.blog.ronnylam.nl
   - +.blog.samsterby.com
   - +.blog.sanifair.xyz
+  - +.blog.simonszu.de
   - +.blog.stegemann.de
   - +.blog.tattiebogle.net
   - +.blog.theadamcooper.com
-  - +.blog.tramasoli.com
   - +.blog.troch.org
   - +.blog.ut0pia.org
   - +.blog.vurpo.fi
+  - +.blog.vyroda.com
   - +.blog.wellgedacht.org
   - +.blogapart.org
   - +.blogator.com
@@ -548,8 +548,8 @@ payload:
   - +.blueplanet.social
   - +.bluesskey.jp
   - +.blueviolet.monster
+  - +.blurt.media
   - +.bne.social
-  - +.bocchi.yorozu.uk
   - +.bodeswell.net
   - +.bodli.mven.nl
   - +.bog.fan
@@ -577,7 +577,6 @@ payload:
   - +.books.gayfr.online
   - +.books.ihatebeinga.live
   - +.books.mxhdr.net
-  - +.books.rollnotice.com
   - +.books.superawesomecorp.space
   - +.bookstagram.com
   - +.bookstodon.com
@@ -591,8 +590,8 @@ payload:
   - +.bookwyrm.it
   - +.bookwyrm.nimbus-moreti.de
   - +.bookwyrm.rollenspiel.monster
-  - +.boopsnoot.de
   - +.borahae.love
+  - +.borg.social
   - +.boriken.social
   - +.boskovice.social
   - +.bostonmusic.online
@@ -604,9 +603,9 @@ payload:
   - +.bots.doo.dad
   - +.bots.fedi.cr
   - +.bots.krohsnest.com
+  - +.bots.lukejohns.online
   - +.bots.mpaq.org
   - +.bots.robots.rodeo
-  - +.boundcovers.com
   - +.bouquins.zbeul.fr
   - +.boys-love.xyz
   - +.boyslop.dev
@@ -680,13 +679,11 @@ payload:
   - +.cab.kemomi.me
   - +.cabanyal.social
   - +.cachapa.cc
-  - +.cafe.coffee-break.cc
   - +.cafe.otter.homes
   - +.cafemaple.cc
   - +.cailincat.cloud
   - +.cal.gaooo.world
   - +.calamity.world
-  - +.calc.rettuce.page
   - +.calckey.tsukuba.page
   - +.calckey.warrows.fr
   - +.calckey.world
@@ -716,14 +713,13 @@ payload:
   - +.catgirls.technology
   - +.cathode.church
   - +.catlogic.me
-  - +.catpost.link
   - +.catsocial.fyi
   - +.catwithaclari.net
-  - +.caw.corbode.com
   - +.cb.ameuma.net
   - +.cccwi.social
   - +.cdninstagram.com
   - +.celebgramme.com
+  - +.celeskey.stfate.net
   - +.celestialscribe.online
   - +.cerulean.page
   - +.cfn.social
@@ -742,12 +738,11 @@ payload:
   - +.chaosphere.hostdon.jp
   - +.char.lissocial.com
   - +.charisskey.com
-  - +.chaskey.net
-  - +.chatan.cc
+  - +.charla.gamingnight.uy
+  - +.chat.globulous.com
   - +.chatsubo.cbrpnk.dev
   - +.chatter.llamarific.social
   - +.chattingdarkly.org
-  - +.chattrbx.com
   - +.cheddarcrackers.club
   - +.cheekibreeki.express
   - +.chemisskey.com
@@ -780,7 +775,6 @@ payload:
   - +.civilloquy.com
   - +.clacks.link
   - +.clanna.dev
-  - +.clar.ke
   - +.claristdon.link
   - +.class.lunanova.dev
   - +.classe.iro.umontreal.ca
@@ -802,6 +796,7 @@ payload:
   - +.cms-twdigitalassets.com
   - +.cmx.dongzhim.in
   - +.cn.tc
+  - +.cobolworx.social
   - +.cocaine.moe
   - +.coconatsu.co
   - +.code4lib.social
@@ -815,9 +810,7 @@ payload:
   - +.colorful-tone.xsns.jp
   - +.colorid.es
   - +.colter.social
-  - +.com.in-nw.net
   - +.com3065-a26.fedihost.io
-  - +.comfy.blue
   - +.comfy.social
   - +.comics.town
   - +.comm.cx
@@ -856,13 +849,11 @@ payload:
   - +.corndog.social
   - +.corneill.es
   - +.cornelius-bell.com
-  - +.corner.si-on.top
   - +.cornichon.me
   - +.corporaterunaways.social
   - +.corporatetravel.social
   - +.correlation.zone
   - +.corteximplant.com
-  - +.cosmos.social
   - +.cosmosenso.site
   - +.cosocial.ca
   - +.costodon.social
@@ -889,7 +880,6 @@ payload:
   - +.creators.social
   - +.creature.social
   - +.creemoseducacioninclusiva.uma.es
-  - +.cremebrul.ee
   - +.cress.space
   - +.crib.social
   - +.crispsandwi.ch
@@ -903,6 +893,7 @@ payload:
   - +.cryptid.cafe
   - +.cryptid.house
   - +.crypto-only.org
+  - +.csictv.csic.es
   - +.csidnet.world
   - +.cubhub.social
   - +.cubnuuy.net
@@ -916,6 +907,7 @@ payload:
   - +.curling.social
   - +.curmudgeon.cafe
   - +.cutie.city
+  - +.cuties.cloud
   - +.cuties.social
   - +.cuties.zip
   - +.cville.online
@@ -934,7 +926,6 @@ payload:
   - +.cztwitter.cz
   - +.d.kg-misskey.net
   - +.d0nuts.im
-  - +.d14n.club
   - +.d3f4ult.space
   - +.d3stodon.com
   - +.daan.social
@@ -962,7 +953,6 @@ payload:
   - +.dataare.cool
   - +.datasci.social
   - +.datavis.social
-  - +.datboi.network
   - +.dawnseekers.xyz
   - +.daxuanempire.com
   - +.daydream.ink
@@ -977,7 +967,6 @@ payload:
   - +.dec.fix.wien
   - +.decentralis.social
   - +.deds.social
-  - +.deen.social
   - +.deepspace.social
   - +.defcon.social
   - +.degrowth.social
@@ -997,10 +986,10 @@ payload:
   - +.dev-friendica.mrpetovan.com
   - +.dev-null.sh
   - +.dev2.kitten-machine.club
-  - +.devblogs.io
   - +.developers.live
   - +.devhub.social
   - +.devianze.city
+  - +.devil-children-alitaso.com
   - +.devmi1.oyasumi.dev
   - +.devopsdays.org
   - +.devs.live
@@ -1034,7 +1023,6 @@ payload:
   - +.dirt.social
   - +.dis-le.de
   - +.dis.gd
-  - +.dis.sociat.ing
   - +.disabled.social
   - +.discontent.fedward.org
   - +.discord-activities.com
@@ -1062,6 +1050,7 @@ payload:
   - +.discover.deltanauten.de
   - +.discrust.diy.net.pl
   - +.discuss.aethelgard.space
+  - +.discuss.hadan.social
   - +.discuss.jacen.moe
   - +.discuss.mschae23.de
   - +.discuss.online
@@ -1069,10 +1058,8 @@ payload:
   - +.discuss.systems
   - +.discuss.tchncs.de
   - +.discuss.voidcentury.net
-  - +.disobey.net
   - +.displayeurope.social
   - +.dissidencetv.video
-  - +.divas.joburg
   - +.dizl.de
   - +.djs.social
   - +.djtv.es
@@ -1117,9 +1104,7 @@ payload:
   - +.douban.com
   - +.douban.fm
   - +.doubanio.com
-  - +.douchi.space
   - +.doujin.biz
-  - +.doushishokun.xyz
   - +.douyin.com
   - +.douyincdn.com
   - +.douyinliving.com
@@ -1197,23 +1182,20 @@ payload:
   - +.edmontonian.social
   - +.edumasto.org
   - +.eduresearch.social
-  - +.eei-misskey.com
   - +.eepy.moe
   - +.eepyth.ing
   - +.efdn.club
   - +.eggware.social
+  - +.egl-community.com
   - +.egomemei.com
   - +.eicker.news
   - +.eientei.org
   - +.eigadon.net
-  - +.eight-bamboo.com
   - +.eimsbuettel.social
-  - +.ein-hub-von-vielen.de
   - +.einbeck.social
   - +.ekho.violaine.xyz
   - +.ekmm.footbath.me
   - +.eksisozluk.com
-  - +.el5.net
   - +.elbarri.online
   - +.eldritch.cafe
   - +.elefant.social
@@ -1231,7 +1213,6 @@ payload:
   - +.emfcamp.org
   - +.emmaus-koeln.de
   - +.emojisouko.xsns.jp
-  - +.empire.miyaco.moe
   - +.en.osm.town
   - +.end0.ru
   - +.endurance.pics
@@ -1240,7 +1221,7 @@ payload:
   - +.enredarnos.org
   - +.entheoconnect.social
   - +.entomophagy.world
-  - +.entropiadaily.pl
+  - +.entropysource.ru
   - +.eon.social
   - +.eorzea.social
   - +.eostagram.com
@@ -1269,11 +1250,14 @@ payload:
   - +.eter9.com
   - +.eternalaugust.com
   - +.etw.uk
+  - +.eunomia-dev.consert.eee.uniwa.gr
   - +.euphorian.net
   - +.eupolicy.social
   - +.europe.pub
   - +.euskirchen.social
   - +.eva.openjw.com
+  - +.eventfrontier.com
+  - +.everything.happens.horse
   - +.evil.social
   - +.eviltoast.org
   - +.evy.pet
@@ -1541,6 +1525,8 @@ payload:
   - +.faeboook.com
   - +.faecebok.com
   - +.faesebook.com
+  - +.faf.watch
+  - +.faf.wtf
   - +.fafacebook.com
   - +.faggotville.com
   - +.faicbooc.com
@@ -1628,7 +1614,6 @@ payload:
   - +.fed.bashinform.ru
   - +.fed.dyne.org
   - +.fed.fsub.de
-  - +.fed.identify.eu.org
   - +.fed.mavzer.org
   - +.feddit.cl
   - +.feddit.dk
@@ -1671,25 +1656,23 @@ payload:
   - +.fedi.kindness.garden
   - +.fedi.lat
   - +.fedi.lynnesbian.space
-  - +.fedi.mandarynki.eu
   - +.fedi.miawgogo.me
   - +.fedi.moegirl.live
   - +.fedi.mousey.world
   - +.fedi.munir.tokyo
   - +.fedi.notesbylex.com
-  - +.fedi.omada.cafe
   - +.fedi.opendronemap.org
   - +.fedi.pathsecho.quest
   - +.fedi.pavluk.org
   - +.fedi.pregnant.horse
   - +.fedi.raccoonden.moe
   - +.fedi.reimu.info
-  - +.fedi.roseis.gay
   - +.fedi.rrr.sh
   - +.fedi.rubikoid.ru
   - +.fedi.seriousbusiness.international
   - +.fedi.social
   - +.fedi.swedish.fish
+  - +.fedi.tesaguri.club
   - +.fedi.thechangebook.org
   - +.fedi.tilde.green
   - +.fedi.topaz.id.au
@@ -1727,14 +1710,12 @@ payload:
   - +.fediver.de
   - +.fediverse.au
   - +.fediverse.distantfuture.org
-  - +.fediverse.elbehnon.de
   - +.fediverse.observer
   - +.fediverse.science
   - +.fediverse.thefloatinglab.world
   - +.fediverse.tv
   - +.fediworld.social
   - +.feed.collectivemedia.space
-  - +.feed.thegamerselite.com
   - +.feedbeat.me
   - +.feedmirror.social
   - +.feelinsonice.com
@@ -1743,6 +1724,8 @@ payload:
   - +.fellies.social
   - +.fem.social
   - +.femboy.enterprises
+  - +.feminization-racing.net
+  - +.fenmou.cyou
   - +.feook.com
   - +.ferabook.com
   - +.feral.cafe
@@ -1822,19 +1805,22 @@ payload:
   - +.fog.highspirits.games
   - +.foggyminds.com
   - +.folium-learning.social
+  - +.follow.schmaller.de
+  - +.fomx.social
   - +.foojay.social
   - +.foolisholivia.gay
   - +.forall.social
   - +.foralltime.icu
+  - +.forcefemm.ing
   - +.foresdon.jp
   - +.forestodon.com
   - +.forestson.duckdns.org
   - +.foreveryou.ng
   - +.forgi.social
-  - +.formu1a.social
   - +.foros.fediverso.gal
   - +.forum.castellvirtual.com
   - +.forum.guncadindex.com
+  - +.forum.jmklab.dev
   - +.forum.storstad.net
   - +.forume.social
   - +.forums.rereading.space
@@ -1915,9 +1901,9 @@ payload:
   - +.friendica.eskimo.com
   - +.friendica.hagew.blog
   - +.friendica.helvetet.eu
-  - +.friendica.hubup.pro
   - +.friendica.kommune4.de
   - +.friendica.me
+  - +.friendica.mesnumeriques.fr
   - +.friendica.myportal.social
   - +.friendica.namestaci.cz
   - +.friendica.nz
@@ -2001,8 +1987,8 @@ payload:
   - +.gardenstate.social
   - +.garr.tv
   - +.gascoigne.social
+  - +.gatestomoria.com
   - +.gatorcountry.club
-  - +.gay.amsterdam
   - +.gaydadon.jp
   - +.gayfr.social
   - +.gaygeek.social
@@ -2024,7 +2010,6 @@ payload:
   - +.gemeinsam.bio
   - +.gempa.social
   - +.genart.social
-  - +.genderheretics.xyz
   - +.geneadon.social
   - +.genealogie.social
   - +.genealysis.social
@@ -2050,6 +2035,7 @@ payload:
   - +.gioia.news
   - +.gioia.social
   - +.girlboss.ing
+  - +.girlcock.club
   - +.girldick.gay
   - +.girls-band.sskey.jp
   - +.glaceon.social
@@ -2067,22 +2053,19 @@ payload:
   - +.glowing.garden
   - +.gluck.cc
   - +.gmajna.social
+  - +.gn2.pics
+  - +.gn2.social
   - +.gnu.gl
   - +.gnulinux.social
   - +.gnulinux.tube
-  - +.go.hubup.pro
-  - +.go5.dev
   - +.gochisou.dev
   - +.gochisou.photo
   - +.gock.love
   - +.godforsaken.website
-  - +.gohanumai.win
-  - +.goingdark.social
   - +.goldcountry.link
   - +.golt.gg
   - +.gongran.studio
   - +.gonk.social
-  - +.goodass.dog
   - +.goodfeeds.net
   - +.goose.directory
   - +.gorone.xyz
@@ -2093,7 +2076,6 @@ payload:
   - +.gr8.pics
   - +.graeber.social
   - +.grafana.social
-  - +.graffitiwall.net
   - +.gram.social
   - +.grand-duchy.net
   - +.grants.cafe
@@ -2111,7 +2093,6 @@ payload:
   - +.greifswald.lgbt
   - +.grenzland.club
   - +.griff.la
-  - +.grimoire.eu.org
   - +.groomlakeroad.com
   - +.groove.city
   - +.group.lt
@@ -2124,7 +2105,7 @@ payload:
   - +.grumpys.online
   - +.grypstube.uni-greifswald.de
   - +.gs.leftic.club
-  - +.gts.bln41.de
+  - +.gts.skobk.in
   - +.guelph.social
   - +.guerrill.art
   - +.gugod.fr
@@ -2159,7 +2140,6 @@ payload:
   - +.hal9.ooo
   - +.halcyon.neon.jp.net
   - +.halo.nu
-  - +.halu.urbahn.org
   - +.ham.moe
   - +.hameln.social
   - +.hammerandchisel.ssl.zendesk.com
@@ -2184,6 +2164,7 @@ payload:
   - +.hauntedgames.net
   - +.hawirkitabak.com
   - +.hawk.acosi.com
+  - +.haxe.social
   - +.haylandt.social
   - +.hayu.sh
   - +.haze.social
@@ -2207,18 +2188,17 @@ payload:
   - +.helvede.net
   - +.heretic.social
   - +.hessen.social
+  - +.hetzner.lol
   - +.hex.st
   - +.hexadon.net
   - +.hexagon.space
   - +.hexbear.net
-  - +.heyvegans.icu
   - +.hhsocial.de
   - +.hhvm.com
   - +.hi-fi.community
   - +.hi.moe.tips
   - +.hibipix.com
   - +.hidamari.apartments
-  - +.hidden.pics
   - +.hieda.moe
   - +.hifacebook.info
   - +.hifish.social
@@ -2229,16 +2209,15 @@ payload:
   - +.hilariouschaos.com
   - +.himagine.club
   - +.hippotterystudio.com
-  - +.hiradai.space
   - +.hiryu-yakiniku.hostdon.ne.jp
   - +.hispagatos.space
-  - +.historiette.lokipropagand.art
   - +.hitchtube.fr
   - +.hive.institute
   - +.hive.qratedspace.me
   - +.hiya.moe
   - +.hiyashi.net
   - +.hkc.social
+  - +.hkust.social
   - +.hns.one
   - +.hobbit.world
   - +.hobbs-end.uk
@@ -2249,6 +2228,7 @@ payload:
   - +.hole.ucas.wtf
   - +.hollow.raccoon.quest
   - +.holm.community
+  - +.holm.video
   - +.hom.ph
   - +.homeless.group
   - +.homestead.social
@@ -2269,19 +2249,19 @@ payload:
   - +.horrortalk.social
   - +.hortensia.social
   - +.hosekjan.cz
+  - +.hoshimoricho.misskey.one
   - +.hostsharing.coop
   - +.hostux.social
   - +.hota.hirachon.otakan.jp
   - +.hoto.moe
   - +.hounds.online
   - +.houshindai.net
-  - +.hovis.lol
   - +.howdee.social
   - +.howse.social
   - +.howseven.social
   - +.hoya.casacamelia.xyz
-  - +.hpi.social
   - +.hsfacebook.com
+  - +.hsnl.social
   - +.httpfacebook.com
   - +.httpsfacebook.com
   - +.httpwwwfacebook.com
@@ -2296,11 +2276,11 @@ payload:
   - +.hub.hubzilla.hu
   - +.hub.imikufans.com
   - +.hub.kliklak.net
+  - +.hub.mmn.ca
   - +.hub.moon.moe
   - +.hub.mtf.party
   - +.hub.netzgemeinde.eu
   - +.hub.princeps-poesis.xyz
-  - +.hub.raf.rs
   - +.hub.sakuragawa.moe
   - +.hub.skoddie.de
   - +.hub.thechangebook.org
@@ -2311,14 +2291,9 @@ payload:
   - +.hubzilla.diaspo.it
   - +.hubzilla.eskimo.com
   - +.hubzilla.fkn-systems.de
-  - +.hubzilla.monster
-  - +.hubzilla.network
   - +.hubzilla.org
   - +.hudsonhub.social
   - +.hueck.social
-  - +.hulvr.com
-  - +.humano.social
-  - +.hunni.space
   - +.hunterlife.net
   - +.hunters.zone
   - +.huoshan.com
@@ -2326,6 +2301,7 @@ payload:
   - +.huoshanzhibo.com
   - +.hupel.info
   - +.hutt.social
+  - +.hvac-tf.net
   - +.hydaelyn.coerthansnowstorm.online
   - +.hydrate.space
   - +.hydrocube.space
@@ -2340,7 +2316,6 @@ payload:
   - +.ibbtown.com
   - +.ibbwstream.schule-bw.de
   - +.ibe.social
-  - +.ibenot.com
   - +.ibh.social
   - +.ibite.lol
   - +.icanteventoot.help
@@ -2371,7 +2346,6 @@ payload:
   - +.ihan.outo.la
   - +.ijug.social
   - +.ika.queloud.net
-  - +.ikaskey.bktsk.com
   - +.ikebukuro.city
   - +.iksky.ikasoba.net
   - +.ikyou.xsns.jp
@@ -2427,7 +2401,6 @@ payload:
   - +.inokashiraskey.jp
   - +.insideok.ru
   - +.insoumis.social
-  - +.inspeer.eduge.ch
   - +.instaadder.com
   - +.instachecker.com
   - +.instafallow.com
@@ -2470,6 +2443,7 @@ payload:
   - +.instagrm.com
   - +.instagtram.com
   - +.instagy.com
+  - +.instakilo.acronet.work
   - +.instamgram.com
   - +.instancia.org
   - +.instangram.com
@@ -2522,8 +2496,8 @@ payload:
   - +.its.bencarneiro.com
   - +.itvplus.iiens.net
   - +.iu.social
+  - +.ivie.cc
   - +.iwatedon.net
-  - +.iway.social
   - +.iwshkey.com
   - +.iyasaretai.pw
   - +.iztasocial.site
@@ -2533,12 +2507,10 @@ payload:
   - +.jar.informatik.uni-oldenburg.de
   - +.jasette.facil.services
   - +.jasonames.com
-  - +.jauntygoat.net
   - +.jawns.club
   - +.jawsome.nevy.xyz
   - +.jazztodon.com
   - +.jbo.social
-  - +.jeju.social
   - +.jena.social
   - +.jiaojiao.org
   - +.jinxd.tech
@@ -2576,7 +2548,6 @@ payload:
   - +.k.fe.derate.me
   - +.k.yumeka.xyz
   - +.k8s.social
-  - +.kadaiyare.com
   - +.kadras.live
   - +.kafeneio.social
   - +.kagamirrorrr.com
@@ -2601,17 +2572,14 @@ payload:
   - +.kanoumina.to
   - +.kaoism.xyz
   - +.kapteinis.lv
-  - +.kaputtendorf.de
   - +.karlsruhe-social.de
   - +.kasakoso.lol
-  - +.kasei.ski
   - +.katholisch.social
   - +.katze.sh
   - +.katzenleben.fritz.cat
   - +.kavlak.uk
   - +.kawane.misskey.online
   - +.kbin.earth
-  - +.kbin.life
   - +.kbin.melroy.org
   - +.kbin.thicknahalf.com
   - +.kcmo.social
@@ -2625,6 +2593,7 @@ payload:
   - +.key.aoki.app
   - +.key.dokodare.ovh
   - +.key.ha72ki.cc
+  - +.key.kubiwa.moe
   - +.keyboards.social
   - +.kfogel.org
   - +.kghorvath.com
@@ -2640,7 +2609,6 @@ payload:
   - +.kinkycats.org
   - +.kino.kompot.si
   - +.kino.schuerz.at
-  - +.kinoko.pw
   - +.kinowolnosc.pl
   - +.kiorin.com
   - +.kirakiratter.com
@@ -2672,7 +2640,6 @@ payload:
   - +.kodcast.com
   - +.kodow.net
   - +.kokagenotes.net
-  - +.kokoro.shugetsu.space
   - +.kolektiva.media
   - +.kolektiva.social
   - +.kollegin.eu
@@ -2692,7 +2659,6 @@ payload:
   - +.koropokkur.mydns.jp
   - +.kosmos.social
   - +.kotikoff.net
-  - +.kotikone.org
   - +.kotlin.social
   - +.kotobaphil-mtdn.eu
   - +.kouros.social
@@ -2705,7 +2671,7 @@ payload:
   - +.kristaps.lv
   - +.ktnfm.com
   - +.kub-rus.ru
-  - +.kudaizuna.top
+  - +.kuboneka.net
   - +.kufeldt.net
   - +.kurage.homes
   - +.kuroyuki-server.misskey.one
@@ -2715,7 +2681,7 @@ payload:
   - +.kutsuya.dev
   - +.kuu.moe
   - +.kvarkki.nexus
-  - +.kwick.rip
+  - +.kviz.leemoon.network
   - +.kwkz.ha72ki.cc
   - +.kyspace.net
   - +.kyuusai-club.xsns.jp
@@ -2756,7 +2722,6 @@ payload:
   - +.laplaza.cafe
   - +.larkspur.one
   - +.laserdisc.party
-  - +.lasersare.fun
   - +.lasersword.club
   - +.lastfree.space
   - +.late-escapism.space
@@ -2809,6 +2774,7 @@ payload:
   - +.lemmy.8bitar.io
   - +.lemmy.8th.world
   - +.lemmy.963.pm
+  - +.lemmy.activitypub.academy
   - +.lemmy.ahall.se
   - +.lemmy.amxl.com
   - +.lemmy.ananace.dev
@@ -2816,6 +2782,7 @@ payload:
   - +.lemmy.ansico.dk
   - +.lemmy.asc6.org
   - +.lemmy.asudox.dev
+  - +.lemmy.b0tt0m.xyz
   - +.lemmy.beagle.quest
   - +.lemmy.belegost.net
   - +.lemmy.bennett.management
@@ -2840,7 +2807,6 @@ payload:
   - +.lemmy.cat
   - +.lemmy.ch3n2k.com
   - +.lemmy.charles.wiki
-  - +.lemmy.charliesmp.net
   - +.lemmy.chillypenguin.net
   - +.lemmy.circenn.win
   - +.lemmy.cnnrduncan.com
@@ -2876,11 +2842,14 @@ payload:
   - +.lemmy.evangineer.net
   - +.lemmy.federate.cc
   - +.lemmy.federate.lol
+  - +.lemmy.fedi.ovh
   - +.lemmy.fedi.zutto.fi
+  - +.lemmy.fedifun.eu
   - +.lemmy.fediverse.jp
   - +.lemmy.flicke.red
   - +.lemmy.fmmd.me
   - +.lemmy.freakaria.com
+  - +.lemmy.freewilltiger.page
   - +.lemmy.fromshado.ws
   - +.lemmy.frozeninferno.xyz
   - +.lemmy.funami.tech
@@ -2902,6 +2871,7 @@ payload:
   - +.lemmy.ill13.com
   - +.lemmy.imagisphe.re
   - +.lemmy.inbutts.lol
+  - +.lemmy.izanami.moe
   - +.lemmy.jacaranda.club
   - +.lemmy.jaypg.pw
   - +.lemmy.jelliefrontier.net
@@ -2919,6 +2889,8 @@ payload:
   - +.lemmy.labfox.fr
   - +.lemmy.lakes.house
   - +.lemmy.lidstah.info
+  - +.lemmy.liebeleu.de
+  - +.lemmy.ligeher.eu
   - +.lemmy.linden.social
   - +.lemmy.linuxuserspace.show
   - +.lemmy.lqx.net
@@ -2928,7 +2900,9 @@ payload:
   - +.lemmy.lynas.ca
   - +.lemmy.mair.io
   - +.lemmy.malplena.net
+  - +.lemmy.manganiello.tech
   - +.lemmy.maquis196.io
+  - +.lemmy.mariusdavid.fr
   - +.lemmy.masto.community
   - +.lemmy.mats.ooo
   - +.lemmy.mayer.rocks
@@ -2954,7 +2928,6 @@ payload:
   - +.lemmy.neko-in.space
   - +.lemmy.net.au
   - +.lemmy.nexus
-  - +.lemmy.nikore.net
   - +.lemmy.nocturnal.garden
   - +.lemmy.nope.ly
   - +.lemmy.norbipeti.eu
@@ -2962,6 +2935,7 @@ payload:
   - +.lemmy.nube-gran.de
   - +.lemmy.nx.dedyn.io
   - +.lemmy.nz
+  - +.lemmy.okr765.com
   - +.lemmy.onlylans.io
   - +.lemmy.openvuture.com
   - +.lemmy.org
@@ -2976,6 +2950,7 @@ payload:
   - +.lemmy.pixelpassport.studio
   - +.lemmy.pleasestopfaxing.social
   - +.lemmy.pootis.network
+  - +.lemmy.porn
   - +.lemmy.pt
   - +.lemmy.quadlaser.org
   - +.lemmy.radio
@@ -2987,6 +2962,7 @@ payload:
   - +.lemmy.runesmite.com
   - +.lemmy.russellmathew.com
   - +.lemmy.sador.me
+  - +.lemmy.salutok.ru
   - +.lemmy.scam-mail.me
   - +.lemmy.scotchandsawdust.duckdns.org
   - +.lemmy.sdf.org
@@ -3006,17 +2982,17 @@ payload:
   - +.lemmy.starlightkel.xyz
   - +.lemmy.stefanoprenna.com
   - +.lemmy.stinky.rip
+  - +.lemmy.stotlandyard.xyz
   - +.lemmy.t-rg.ws
   - +.lemmy.tauata.com
+  - +.lemmy.techtailors.net
   - +.lemmy.teqqy.de
-  - +.lemmy.tevtra.com
   - +.lemmy.tgxn.net
-  - +.lemmy.theknopps.com
+  - +.lemmy.thewooskeys.com
   - +.lemmy.tjadin.com
   - +.lemmy.tobyvin.dev
   - +.lemmy.today
   - +.lemmy.toldi.eu
-  - +.lemmy.toot.pt
   - +.lemmy.transrights.fyi
   - +.lemmy.trippy.pizza
   - +.lemmy.tserts.com
@@ -3024,12 +3000,14 @@ payload:
   - +.lemmy.uhhoh.com
   - +.lemmy.umany222.net
   - +.lemmy.umucat.day
+  - +.lemmy.unboiled.info
   - +.lemmy.uninsane.org
   - +.lemmy.unryzer.eu
   - +.lemmy.ur.mk
   - +.lemmy.usuck.fyi
   - +.lemmy.vg
   - +.lemmy.wald.icu
+  - +.lemmy.walker.cafe
   - +.lemmy.waynetec.us
   - +.lemmy.world
   - +.lemmy.wtf
@@ -3099,7 +3077,6 @@ payload:
   - +.lillesand.social
   - +.lily.network
   - +.lilymagic.com
-  - +.liminalgici.spacc.eu.org
   - +.lin.ee
   - +.line-apps-beta.com
   - +.line-apps-rc.com
@@ -3119,6 +3096,7 @@ payload:
   - +.lineshoppingseller.com
   - +.linetv.tw
   - +.lingo.lol
+  - +.linguisten.info
   - +.linh.social
   - +.link.baai.ac.cn
   - +.linkage.ds8.zone
@@ -3152,7 +3130,6 @@ payload:
   - +.liverail.tv
   - +.livers.jp
   - +.livho.uber.space
-  - +.lizards.live
   - +.ljs.social
   - +.lm.boing.icu
   - +.lm.inu.is
@@ -3177,19 +3154,15 @@ payload:
   - +.lol.lobos.lol
   - +.loli.church
   - +.loli.rodeo
-  - +.lolicon.monster
   - +.loma.ml
   - +.lone.earth
   - +.longcovid.social
-  - +.longlandclan.id.au
   - +.lookup.citizenskies.com
   - +.looky.com
-  - +.looop.day
   - +.loop.neok.me
   - +.loquendotv.net
   - +.loquendotv.zsh.jp
   - +.lor.sh
-  - +.lorebound.club
   - +.lostpod.space
   - +.lotuseffect.social
   - +.lou.lt
@@ -3205,15 +3178,12 @@ payload:
   - +.lubbock.social
   - +.lucha.nyc
   - +.ludosphere.fr
-  - +.lust4love.eu.org
-  - +.lustigetiernamenbubble.de
   - +.lutaines.eu
   - +.lux-nightclub.com
   - +.luzeed.org
   - +.lviv.social
   - +.lyingvoid.social
   - +.m-i.im
-  - +.m.33.ax
   - +.m.758.works
   - +.m.77iro.life
   - +.m.abunchtell.com
@@ -3228,12 +3198,10 @@ payload:
   - +.m.chino.tw
   - +.m.cmx.im
   - +.m.contextmode.xyz
-  - +.m.coolhost.fr
   - +.m.d3bu.net
   - +.m.efg-ober-ramstadt.de
   - +.m.einverne.info
   - +.m.eskey.click
-  - +.m.fedica.com
   - +.m.filmfreedom.net
   - +.m.futex.au
   - +.m.g3l.org
@@ -3250,7 +3218,7 @@ payload:
   - +.m.monika.im
   - +.m.n7m.xyz
   - +.m.nekohub.uk
-  - +.m.neutral-human.net
+  - +.m.nintendojo.fr
   - +.m.odeioikr.com
   - +.m.okaprog.com
   - +.m.otter.homes
@@ -3259,9 +3227,8 @@ payload:
   - +.m.prettyshiny.org
   - +.m.pupu.moe
   - +.m.qqs.tw
-  - +.m.quaoar.xyz
   - +.m.shibshib.f5.si
-  - +.m.somincola.org
+  - +.m.somanydoors.ca
   - +.m.stcat.com
   - +.m.sv209.com
   - +.m.telecom.moe
@@ -3308,7 +3275,7 @@ payload:
   - +.mailcow.social
   - +.mainspitze.social
   - +.mainz.social
-  - +.makegayfriends.com
+  - +.make-it.fr
   - +.makeitopen.com
   - +.makersocial.online
   - +.makerspace.au
@@ -3316,7 +3283,6 @@ payload:
   - +.makervine.net
   - +.makes.hoof-paw.art
   - +.makka.moe
-  - +.malison.org
   - +.mallegolhansen.com
   - +.malu.today
   - +.maly.io
@@ -3333,9 +3299,11 @@ payload:
   - +.maniakey.com
   - +.maniakey.homes
   - +.manitu.social
+  - +.maple.84bami.net
   - +.maple.social
   - +.mapstodon.space
   - +.mapsupport.de
+  - +.marchine.tail8bb7a3.ts.net
   - +.marctodon.marci.one
   - +.mariconear.social
   - +.maritime.social
@@ -3352,14 +3320,12 @@ payload:
   - +.mast.areplan.org
   - +.mast.booksthatburn.com
   - +.mast.boston
-  - +.mast.eu.org
   - +.mast.hpc.social
   - +.mast.john1126.com
   - +.mast.lat
   - +.mast.linuxgamecast.com
   - +.mast.lt
   - +.mast.madmolelabs.com
-  - +.mast.moe
   - +.mast.rbg-l.de
   - +.mast.shbbl.ru
   - +.mast.shitpostbot.com
@@ -3438,13 +3404,14 @@ payload:
   - +.mastodon-test.fsd.team
   - +.mastodon-test.hakatashi.com
   - +.mastodon-test.thenexus.today
+  - +.mastodon-tw.com
   - +.mastodon.0011.lt
   - +.mastodon.1984.cz
   - +.mastodon.1in1.net
   - +.mastodon.24bit48khz.de
-  - +.mastodon.3dgo.net
   - +.mastodon.3fx.ch
   - +.mastodon.aads.cloud
+  - +.mastodon.abstractbits.net
   - +.mastodon.acc.sunet.se
   - +.mastodon.acm.org
   - +.mastodon.adst.org
@@ -3455,7 +3422,6 @@ payload:
   - +.mastodon.amerharb.com
   - +.mastodon.ameth.org
   - +.mastodon.ampericus.net
-  - +.mastodon.anesthetizeme.net
   - +.mastodon.animint.fr
   - +.mastodon.anteiku.mydns.jp
   - +.mastodon.arabipro.net
@@ -3463,7 +3429,6 @@ payload:
   - +.mastodon.art
   - +.mastodon.ashevillains.org
   - +.mastodon.atikoro.net
-  - +.mastodon.atjus.uk
   - +.mastodon.au
   - +.mastodon.aventer.biz
   - +.mastodon.baazee.social
@@ -3477,13 +3442,10 @@ payload:
   - +.mastodon.bergen.social
   - +.mastodon.berlin
   - +.mastodon.bestiver.se
-  - +.mastodon.bhop.zone
   - +.mastodon.bida.im
   - +.mastodon.binarygnome.com
   - +.mastodon.bit.nl
   - +.mastodon.bits-und-baeume.org
-  - +.mastodon.blablalinux.be
-  - +.mastodon.blackblock.rocks
   - +.mastodon.blaede.family
   - +.mastodon.blaster.com.ar
   - +.mastodon.blindhedgehog.de
@@ -3499,7 +3461,6 @@ payload:
   - +.mastodon.buzhangjiuzhou.com
   - +.mastodon.bv.linksjugend-solid.de
   - +.mastodon.castlemistsoftware.com
-  - +.mastodon.cat
   - +.mastodon.catgirl.cloud
   - +.mastodon.cattail.uk
   - +.mastodon.catwuschel.com
@@ -3529,13 +3490,13 @@ payload:
   - +.mastodon.cocamserverguild.com
   - +.mastodon.codingfield.com
   - +.mastodon.coffee
-  - +.mastodon.coffee-break.cc
   - +.mastodon.collazo.ws
   - +.mastodon.com.br
   - +.mastodon.com.pl
   - +.mastodon.com.tr
   - +.mastodon.communick.com
   - +.mastodon.compositecomputer.club
+  - +.mastodon.computingcache.com
   - +.mastodon.content.town
   - +.mastodon.cooleysekula.net
   - +.mastodon.cosmicanimal.jp
@@ -3547,6 +3508,7 @@ payload:
   - +.mastodon.cultuur.social
   - +.mastodon.cultuurpers.nl
   - +.mastodon.cyperpunk.de
+  - +.mastodon.d14n.club
   - +.mastodon.davinkevin.fr
   - +.mastodon.de
   - +.mastodon.deadname.gay
@@ -3599,7 +3561,6 @@ payload:
   - +.mastodon.fancy.org.uk
   - +.mastodon.fedi.bzh
   - +.mastodon.fediblue.de
-  - +.mastodon.femboyfurry.net
   - +.mastodon.fibre74.fr
   - +.mastodon.fightforthefuture.org
   - +.mastodon.firo.org
@@ -3626,6 +3587,7 @@ payload:
   - +.mastodon.gamedev.place
   - +.mastodon.garden
   - +.mastodon.gardensoul.org
+  - +.mastodon.gastrokon.com
   - +.mastodon.geekery.org
   - +.mastodon.getcrazy.today
   - +.mastodon.ghostdub.de
@@ -3667,7 +3629,6 @@ payload:
   - +.mastodon.hurley.page
   - +.mastodon.hypnoguys.com
   - +.mastodon.ie
-  - +.mastodon.igl.ooo
   - +.mastodon.illumos.cafe
   - +.mastodon.im
   - +.mastodon.imagisphe.re
@@ -3680,7 +3641,6 @@ payload:
   - +.mastodon.infinitelibraries.com
   - +.mastodon.infodocs.eu
   - +.mastodon.iow.social
-  - +.mastodon.ip6.li
   - +.mastodon.ir0k.de
   - +.mastodon.irex.aretex.ca
   - +.mastodon.is-hardly.online
@@ -3703,7 +3663,6 @@ payload:
   - +.mastodon.kitchen
   - +.mastodon.klaaspier.nl
   - +.mastodon.kleph.eu
-  - +.mastodon.kodesumber.com
   - +.mastodon.kotet.jp
   - +.mastodon.kronk.info
   - +.mastodon.ktachibana.party
@@ -3724,13 +3683,12 @@ payload:
   - +.mastodon.liersch.it
   - +.mastodon.linuxmuster.net
   - +.mastodon.lithium03.info
-  - +.mastodon.liyuan.app
   - +.mastodon.lli.be
   - +.mastodon.lmddc.lu
   - +.mastodon.logilab.fr
   - +.mastodon.london
+  - +.mastodon.longlandclan.id.au
   - +.mastodon.lothlorien.net
-  - +.mastodon.louisematic.site
   - +.mastodon.lovetux.net
   - +.mastodon.lqx.net
   - +.mastodon.luanti.ru
@@ -3752,6 +3710,7 @@ payload:
   - +.mastodon.maxihan.com
   - +.mastodon.me.uk
   - +.mastodon.mediafaro.org
+  - +.mastodon.medica.im
   - +.mastodon.medienzentrenbw.de
   - +.mastodon.melin.org
   - +.mastodon.merkel.info
@@ -3763,20 +3722,17 @@ payload:
   - +.mastodon.misty.garden
   - +.mastodon.ml
   - +.mastodon.mnetwork.co.kr
-  - +.mastodon.monoceros.co.za
-  - +.mastodon.moonling.nl
   - +.mastodon.moscow
   - +.mastodon.motcha.tech
   - +.mastodon.moule.world
   - +.mastodon.muage.org
   - +.mastodon.murkworks.net
+  - +.mastodon.mx
   - +.mastodon.my
   - +.mastodon.my-ant.myds.me
   - +.mastodon.myaddomain.org
-  - +.mastodon.n5h.co
   - +.mastodon.n6.io
   - +.mastodon.naiveapps.com
-  - +.mastodon.naturalorder.me
   - +.mastodon.neat.computer
   - +.mastodon.nekohell.eu
   - +.mastodon.neometropolis.net
@@ -3807,7 +3763,6 @@ payload:
   - +.mastodon.openriver.net
   - +.mastodon.opportunis.me
   - +.mastodon.opter.org
-  - +.mastodon.org.uk
   - +.mastodon.otherworldsink.com
   - +.mastodon.ozioso.online
   - +.mastodon.parleur.net
@@ -3820,7 +3775,6 @@ payload:
   - +.mastodon.pixeloasis.eu
   - +.mastodon.pnpde.social
   - +.mastodon.pontalk.com
-  - +.mastodon.praxis.red
   - +.mastodon.progaccess.net
   - +.mastodon.projetretro.io
   - +.mastodon.pub.solar
@@ -3888,12 +3842,14 @@ payload:
   - +.mastodon.suderman.dev
   - +.mastodon.svc.iri-research.org
   - +.mastodon.swee.codes
+  - +.mastodon.swisswaffen.com
   - +.mastodon.systemisch.dev
   - +.mastodon.tacoma.community
   - +.mastodon.tails.ch
   - +.mastodon.tal.org
   - +.mastodon.tallulah.fi
   - +.mastodon.teamnerds.cool
+  - +.mastodon.teccave.de
   - +.mastodon.teia.art
   - +.mastodon.tejat.net
   - +.mastodon.testausserveri.fi
@@ -3904,7 +3860,6 @@ payload:
   - +.mastodon.thirring.org
   - +.mastodon.tmm.cx
   - +.mastodon.tn
-  - +.mastodon.tod.net
   - +.mastodon.tokyo
   - +.mastodon.top
   - +.mastodon.totmin.ru
@@ -3924,9 +3879,7 @@ payload:
   - +.mastodon.unwi.re
   - +.mastodon.uy
   - +.mastodon.vaporghost.at
-  - +.mastodon.varjonvalo.fi
   - +.mastodon.versi-tech.com
-  - +.mastodon.vhome.info
   - +.mastodon.vierkantor.com
   - +.mastodon.vlaanderen
   - +.mastodon.vtip.me
@@ -3958,7 +3911,6 @@ payload:
   - +.mastodon.zergy.net
   - +.mastodon.zeus.gent
   - +.mastodon.zip
-  - +.mastodon.zombor.net
   - +.mastodon2.juggler.jp
   - +.mastodonapp.uk
   - +.mastodonczech.cz
@@ -3984,12 +3936,10 @@ payload:
   - +.mathstodon.xyz
   - +.mathtod.online
   - +.mato.social
-  - +.matsuskey.kazuiton.com
   - +.matterofti.me
   - +.matthewbogart.com
   - +.mattyaski.co
   - +.matx.eus
-  - +.maximux.suwonmars.com
   - +.maxvolu.me
   - +.mazanec.social
   - +.mazaska.social
@@ -3999,7 +3949,6 @@ payload:
   - +.mcrouter.net
   - +.mcrouter.org
   - +.mcseekeri.com
-  - +.mcyt.cc
   - +.md.ggtea.org
   - +.md.korako.me
   - +.md.tappedin.fm
@@ -4011,7 +3960,6 @@ payload:
   - +.me.memories.am
   - +.me.ns.ci
   - +.meadowlark.social
-  - +.mech-misskey.com
   - +.mecha.garden
   - +.media.interior.edu.uy
   - +.media.kimbook.cc
@@ -4019,6 +3967,7 @@ payload:
   - +.media.nolog.cz
   - +.media.nsh.is
   - +.media.opendigital.info
+  - +.media.privacyinternational.org
   - +.media.sund-fornuft.dk
   - +.media.zat.im
   - +.medialibre.social
@@ -4060,7 +4009,6 @@ payload:
   - +.mercur.ing
   - +.mergl.in
   - +.merovingian.club
-  - +.merping.synth.download
   - +.meshed.cloud
   - +.mesmerized.online
   - +.messenger.com
@@ -4098,10 +4046,8 @@ payload:
   - +.mi.bokukoha.dev
   - +.mi.cbrx.io
   - +.mi.chikage.net
-  - +.mi.dabiden.net
   - +.mi.eap.vg
   - +.mi.ghz00.net
-  - +.mi.ginnannman.com
   - +.mi.growthers.dev
   - +.mi.ha5hi8.space
   - +.mi.harumakizaemon.net
@@ -4110,9 +4056,6 @@ payload:
   - +.mi.hobymour.net
   - +.mi.ice-house.net
   - +.mi.ikkaku.me
-  - +.mi.kabo.cab
-  - +.mi.kentaro1043.com
-  - +.mi.kimama-lab.net
   - +.mi.kinachan.com
   - +.mi.kitsunebi-ya.com
   - +.mi.kochudaho.me
@@ -4120,13 +4063,9 @@ payload:
   - +.mi.kyanos.one
   - +.mi.lapiskey.xyz
   - +.mi.les-requin.net
-  - +.mi.maikaze.moe
   - +.mi.maple-tree.net
   - +.mi.mashiro.site
-  - +.mi.mieux.cc
   - +.mi.miteiqwq.com
-  - +.mi.miyaco.moe
-  - +.mi.msjp.pro
   - +.mi.mtomo.uk
   - +.mi.mushus.net
   - +.mi.nanako-net.info
@@ -4139,7 +4078,6 @@ payload:
   - +.mi.re22.net
   - +.mi.rerac.dev
   - +.mi.riperbool.com
-  - +.mi.rnana.com
   - +.mi.seanut.app
   - +.mi.shellgei.org
   - +.mi.shiromaru.work
@@ -4170,10 +4108,8 @@ payload:
   - +.mi1.sha0.jp
   - +.mi13.ijs01140.dev
   - +.mi2.icu
-  - +.mi2.suzusiro.com
   - +.mice.tel
   - +.michinsekki.cc
-  - +.micro.blogs.princeton.edu
   - +.micro.lifeblog.pro
   - +.micro.mkp.ca
   - +.micro.rzhi.xyz
@@ -4188,16 +4124,13 @@ payload:
   - +.mikagram.com
   - +.miki.live4you.one
   - +.mikrotik.social
-  - +.miku.dewm.ca
   - +.miku.social
   - +.milkiyatelier.quest
   - +.milliways.social
-  - +.milpamerica.org
   - +.milu.moe
   - +.mimiclem.me
   - +.minazukey.uk
   - +.mindly.social
-  - +.minecraft.bktsk.com
   - +.mineskey.xyz
   - +.miniwa.moe
   - +.minnesotasocial.net
@@ -4213,8 +4146,8 @@ payload:
   - +.miruku.cafe
   - +.mirus.club
   - +.misachan.net
+  - +.miscellaneous.click
   - +.misky.moonbunny.cafe
-  - +.misky.rikunagiweb.jp
   - +.misp-community.org
   - +.miss.jo3qma.com
   - +.miss.studio-nosa.live
@@ -4237,31 +4170,19 @@ payload:
   - +.misskey.adlyrs.io
   - +.misskey.adzukimame.com
   - +.misskey.afy.jp
-  - +.misskey.always-we-need.games
-  - +.misskey.amfedisr.net
-  - +.misskey.amikass.dev
   - +.misskey.anjara.eu
-  - +.misskey.ao9s.net
   - +.misskey.argentum-lacrima.live-on.net
   - +.misskey.art
   - +.misskey.artificial-ryan.us
   - +.misskey.ashigayahomura.com
   - +.misskey.assaultli.ly
-  - +.misskey.auroraplanet.blue
-  - +.misskey.ayutsuki.net
   - +.misskey.bakedbanana.net
   - +.misskey.bearodactyl.dev
-  - +.misskey.bktsk.com
   - +.misskey.blue
-  - +.misskey.bluelacan.com
   - +.misskey.bocc.de
   - +.misskey.bootjp.me
-  - +.misskey.br-project.jp
-  - +.misskey.buicha.jp
   - +.misskey.caligula-sea.net
-  - +.misskey.cannorin.net
   - +.misskey.canpavon.cat
-  - +.misskey.chcolte.com
   - +.misskey.chilitreat.dev
   - +.misskey.chn.moe
   - +.misskey.claustra01.net
@@ -4278,6 +4199,7 @@ payload:
   - +.misskey.ee
   - +.misskey.ellidaf.ru
   - +.misskey.elmakyu.net
+  - +.misskey.erenoa.com
   - +.misskey.eulendore.xyz
   - +.misskey.exmonji.com
   - +.misskey.favskey.online
@@ -4288,43 +4210,33 @@ payload:
   - +.misskey.fryer.net.au
   - +.misskey.fumbledice.party
   - +.misskey.furry-r-moonrabbitbower.com
-  - +.misskey.fusenstage.com
   - +.misskey.gallen881.com
   - +.misskey.gamelore.fun
   - +.misskey.gg
   - +.misskey.gingarenpo.com
   - +.misskey.gothloli.club
-  - +.misskey.gourry.zip
   - +.misskey.greent.jp
   - +.misskey.grid-space.io
   - +.misskey.grtsinry43.com
-  - +.misskey.grun-works.jp
   - +.misskey.hacusk.net
-  - +.misskey.hakoniwa-project.com
   - +.misskey.haku-kazamaru.club
   - +.misskey.halby24.com
   - +.misskey.hamadder3.tokyo
-  - +.misskey.hapichan.dev
   - +.misskey.haun.jp
   - +.misskey.hawk-tomy.dev
   - +.misskey.hikalium.dev
-  - +.misskey.injabie3.moe
   - +.misskey.io
   - +.misskey.joji-ani.me
   - +.misskey.kasu.me
-  - +.misskey.katasumi.net
   - +.misskey.kawasemi256.net
   - +.misskey.kcs1959.jp
   - +.misskey.keisankibou.net
-  - +.misskey.kencir.blog
   - +.misskey.kiwamono901.net
   - +.misskey.kknt.net
-  - +.misskey.kohakuserver.f5.si
   - +.misskey.kokshi.com
   - +.misskey.korucha.com
   - +.misskey.kph-l.com
   - +.misskey.kushiro-u.jp
-  - +.misskey.kuzyokaren.com
   - +.misskey.kyoupro.com
   - +.misskey.kyu.sh
   - +.misskey.kzfk.win
@@ -4336,21 +4248,18 @@ payload:
   - +.misskey.lehhair.net
   - +.misskey.life
   - +.misskey.love
-  - +.misskey.march7th.cn
-  - +.misskey.mercuryksm.net
+  - +.misskey.metoniwa.com
   - +.misskey.millegliese581.dev
   - +.misskey.mintcream.blue
   - +.misskey.mirenk.net
   - +.misskey.mn841.com
   - +.misskey.mochi33.com
   - +.misskey.moe
-  - +.misskey.moeskey.com
   - +.misskey.momizi06.com
   - +.misskey.mugiko.moe
   - +.misskey.n1l.dev
   - +.misskey.na2na.dev
   - +.misskey.nakamurou.com
-  - +.misskey.nazetws.com
   - +.misskey.neka.site
   - +.misskey.nekovo.dev
   - +.misskey.nekoyoukan.com
@@ -4372,6 +4281,7 @@ payload:
   - +.misskey.osyakasyama.me
   - +.misskey.otnc.dev
   - +.misskey.palmie.jp
+  - +.misskey.pancakecats.qzz.io
   - +.misskey.peruki.dev
   - +.misskey.pm
   - +.misskey.pokete.dev
@@ -4397,20 +4307,16 @@ payload:
   - +.misskey.solmyr2000.com
   - +.misskey.ssskkk.top
   - +.misskey.stream
-  - +.misskey.sui-ryu.net
   - +.misskey.sukonbu.party
   - +.misskey.sweshelo.jp
-  - +.misskey.syachiku.info
   - +.misskey.syahu.com
   - +.misskey.systems
-  - +.misskey.t1nyb0x.cloud
   - +.misskey.tagomori.dev
   - +.misskey.takashi-tkg.com
   - +.misskey.takehi.to
   - +.misskey.takeko.cyou
   - +.misskey.tako2bo.com
   - +.misskey.tarohouse.net
-  - +.misskey.tech
   - +.misskey.tiff-38.net
   - +.misskey.tobitti.net
   - +.misskey.tosaken1116.com
@@ -4421,7 +4327,6 @@ payload:
   - +.misskey.ubanis.com
   - +.misskey.vip
   - +.misskey.virtualrocketwatching.net
-  - +.misskey.void.gift
   - +.misskey.walnuts.dev
   - +.misskey.waya0125.com
   - +.misskey.wotsulabo.net
@@ -4431,7 +4336,6 @@ payload:
   - +.misskey.yancya.club
   - +.misskey.yeonji.net
   - +.misskey.yukineko.me
-  - +.misskey.yukoduka.com
   - +.misskey.yunpon.club
   - +.misskey00.moirai.dev
   - +.misskey6.subaseka.net
@@ -4443,7 +4347,6 @@ payload:
   - +.mistyreverie.org
   - +.mitir.social
   - +.mivatter.com
-  - +.miwkey.miwpayou0808.info
   - +.mixed-reality.social
   - +.mizstadon.com
   - +.mjob.me
@@ -4475,7 +4378,6 @@ payload:
   - +.mk.peg.osaka
   - +.mk.pibo.moe
   - +.mk.precure.fun
-  - +.mk.puzzlesskey.com
   - +.mk.shiro.ink
   - +.mk.shrimpia.network
   - +.mk.shrine.moe
@@ -4499,7 +4401,6 @@ payload:
   - +.mobilefacebook.com
   - +.mochitodon.com
   - +.modelrailroadballast.com
-  - +.modest.com
   - +.modlabs.social
   - +.moe.cat
   - +.moe.mitchi.moe
@@ -4513,7 +4414,6 @@ payload:
   - +.moggies.ink
   - +.mograph.social
   - +.moist.catsweat.com
-  - +.mojimoji.date
   - +.momosuki.f5.si
   - +.momou.photo
   - +.momou.social
@@ -4532,12 +4432,10 @@ payload:
   - +.morbier.foo
   - +.moresci.sale
   - +.morichka.xsns.jp
-  - +.moriyashrine.net
   - +.morph.oksocial.net
   - +.morph.todon.de
   - +.moss.church
   - +.mosslawn.space
-  - +.motube.online
   - +.mountaincommunity.co
   - +.mountains.photos
   - +.mountains.social
@@ -4556,7 +4454,6 @@ payload:
   - +.msk.i-red.info
   - +.msk.ilnk.info
   - +.msk.kitamiss.com
-  - +.msk.kitazawa.me
   - +.msk.owu.one
   - +.msk.roppongimfg.xyz
   - +.msk.seppuku.club
@@ -4565,7 +4462,6 @@ payload:
   - +.msky.co8rt.blue
   - +.msky.dstln.com
   - +.msky.haibala.com
-  - +.msky.halfdos.net
   - +.msky.haruyjsn.net
   - +.msky.ospn.jp
   - +.msky.toma09to.com
@@ -4585,6 +4481,7 @@ payload:
   - +.mstdn-kitakubu.com
   - +.mstdn-srv1.social.boorloo.dev
   - +.mstdn.3naly.xyz
+  - +.mstdn.adminero.it
   - +.mstdn.al.kut.jp
   - +.mstdn.alicia.ne.jp
   - +.mstdn.animexx.de
@@ -4596,9 +4493,7 @@ payload:
   - +.mstdn.blueday.blue
   - +.mstdn.business
   - +.mstdn.ca
-  - +.mstdn.cc
   - +.mstdn.ch
-  - +.mstdn.coasa.me
   - +.mstdn.crmbl.uk
   - +.mstdn.delmulin.com
   - +.mstdn.di-do.net
@@ -4618,6 +4513,7 @@ payload:
   - +.mstdn.hostdon.jp
   - +.mstdn.hyogo.jp
   - +.mstdn.ikebuku.ro
+  - +.mstdn.in.th
   - +.mstdn.io
   - +.mstdn.isometry.group
   - +.mstdn.jp
@@ -4673,7 +4569,6 @@ payload:
   - +.mstdn.tomokiwakimoto.com
   - +.mstdn.twst.me
   - +.mstdn.uec.tokyo
-  - +.mstdn.vodka
   - +.mstdn.wildtree.jp
   - +.mstdn.wopr.systems
   - +.mstdn.world
@@ -4687,7 +4582,6 @@ payload:
   - +.mtdn.nexusresearchlabstest.com
   - +.mtg.garden
   - +.mtgzone.com
-  - +.mtn.selfre.cc
   - +.mtrichardson.com
   - +.mublog.nl
   - +.mudhut.social
@@ -4713,14 +4607,12 @@ payload:
   - +.muso.social
   - +.mustard.blog
   - +.mustardon.tokyo
-  - +.mustodon.kattsu.com
   - +.mutirao.social
   - +.mutual.tls.zone
   - +.mvk.com
   - +.mvm.lol
   - +.my-sky.blue
   - +.my-sunshine.video
-  - +.my.bokumono.club
   - +.my.devsuite.app
   - +.my.elven.pw
   - +.my.lono.space
@@ -4731,9 +4623,9 @@ payload:
   - +.myce.li
   - +.mycircle.events
   - +.myfbfans.com
+  - +.myhm.space
   - +.mylittle.boutique
   - +.myna.social
-  - +.mypocketpals.online
   - +.myprostatecancerjourney.us
   - +.mysportgallery.com
   - +.mystical.garden
@@ -4751,12 +4643,10 @@ payload:
   - +.nagoyadon.jp
   - +.nahe.social
   - +.nahetown.social
-  - +.nako.win
   - +.namtao.com
   - +.nanotrasen.zone
   - +.nantoyadokari.xsns.jp
   - +.naopix.fr
-  - +.nap.social
   - +.narikiri.hostdon.ne.jp
   - +.nashtodon.com
   - +.nastub.cz
@@ -4768,6 +4658,7 @@ payload:
   - +.natuyasumisskey.jp
   - +.nautilus.place
   - +.navi.beer
+  - +.navi.social
   - +.nayukana.info
   - +.nba.space
   - +.nbabot.net
@@ -4787,7 +4678,6 @@ payload:
   - +.nekton.social
   - +.neo.gyara.moe
   - +.neon.cybre.stream
-  - +.neon.ecarlate.app
   - +.neondystopia.world
   - +.neonphoenix.net
   - +.neopaquita.es
@@ -4802,9 +4692,7 @@ payload:
   - +.nervesocket.com
   - +.neshweb.tv
   - +.net.miaumuh.ch
-  - +.netalk.site
   - +.netheads.online
-  - +.netsphere.one
   - +.network.seqular.net
   - +.networked-media.itp.io
   - +.networkteam.social
@@ -4827,7 +4715,6 @@ payload:
   - +.news.piaf.im
   - +.newsfeed.com
   - +.newsie.social
-  - +.newskey.cc
   - +.newskey.ja-jp.org
   - +.newsmast.community
   - +.newsmast.social
@@ -4992,17 +4879,15 @@ payload:
   - +.nr.akarinext.org
   - +.nrc.social
   - +.nrw.social
-  - +.nsfwmisskey.narazaka.net
   - +.nsinteger.com
   - +.ntr.jp.net
   - +.nuacht.live
   - +.nuages.cloud
   - +.nuernberg.social
-  - +.nukers-misskey.hpc-densi.f5.si
   - +.nuklear.family
   - +.nuku.trabun.org
   - +.nullisland.social
-  - +.nunosaki.net
+  - +.nusara.org
   - +.nutmeg.social
   - +.nuxy.social
   - +.nw.hnpse.com
@@ -5029,14 +4914,12 @@ payload:
   - +.obeya.social
   - +.obradoirodaresonancia.lostrego.org
   - +.obufalus.jp
+  - +.oc.todon.fr
   - +.occm.cc
   - +.occult.club
   - +.occult.town
-  - +.oceanplayground.social
   - +.ocw.social
   - +.odakyu.app
-  - +.oddprocess.social
-  - +.oddte.ch
   - +.odenwald.social
   - +.odin.lanofthedead.xyz
   - +.odycdn.com
@@ -5049,7 +4932,6 @@ payload:
   - +.oflosky.com
   - +.oga.aiichiro.jp
   - +.ogp.me
-  - +.ohaa.xyz
   - +.ohai.social
   - +.ohal473.xsns.jp
   - +.ohbear.wtf
@@ -5057,12 +4939,10 @@ payload:
   - +.ohtrmi.cbrx.io
   - +.ohyeahcss.com
   - +.oisaur.com
-  - +.ojousama-tea.party
   - +.ok.games
   - +.ok.ru
   - +.okcdn.ru
   - +.okde.me
-  - +.okekitabaya.xsns.jp
   - +.okla.social
   - +.okpeace.org
   - +.oktech.ru
@@ -5092,7 +4972,6 @@ payload:
   - +.onlyarts.social
   - +.onlycasino.legal
   - +.onlyfans.com
-  - +.onsen-musume.fun
   - +.ooe.social
   - +.oomfie.city
   - +.oomfie.world
@@ -5120,6 +4999,7 @@ payload:
   - +.opinion.pub
   - +.oplay.radiomercure.fr
   - +.opsone.social
+  - +.orbiscognito.com
   - +.orc.forest.hostdon.ne.jp
   - +.orcacruises.pro
   - +.orcas.enjoying.yachts
@@ -5128,14 +5008,12 @@ payload:
   - +.orfodon.org
   - +.organica.social
   - +.orphaned.monster
-  - +.orreadi.com
   - +.ortensia-moe-moe.club
   - +.orthis.social
   - +.orwell.fun
   - +.orz.uno
   - +.oshi.social
   - +.oshiro.hirunohi.com
-  - +.osintua.eu
   - +.oslo.town
   - +.osmcast.social
   - +.osna.social
@@ -5154,6 +5032,7 @@ payload:
   - +.ottawa.place
   - +.otter.garden
   - +.ouin.land
+  - +.oulipo.social
   - +.our.devchatter.com
   - +.oursky.social
   - +.oursocial.club
@@ -5168,10 +5047,8 @@ payload:
   - +.ouvaton.coop
   - +.ovaltube.codinglab.ch
   - +.overctrl.dbzer0.com
-  - +.overgrown.garden
   - +.owo.cafe
   - +.owo.ff15.eu
-  - +.owo.rs
   - +.owo.town
   - +.ozhika.me
   - +.ozlabs.house
@@ -5207,7 +5084,6 @@ payload:
   - +.pao.moe
   - +.paopu.social
   - +.paosskey.fd-sns.com
-  - +.paosskey.xsns.jp
   - +.paperbay.org
   - +.paperjale.eus
   - +.parang.apartments
@@ -5229,6 +5105,7 @@ payload:
   - +.patchwork.io
   - +.patesadon.com
   - +.patriciadrive.com
+  - +.patriot.online
   - +.paw.photo
   - +.pawb.fun
   - +.pawb.social
@@ -5248,7 +5125,7 @@ payload:
   - +.peertube-demo.lern.link
   - +.peertube.0011.lt
   - +.peertube.10mn.space
-  - +.peertube.22f.uk
+  - +.peertube.1312.media
   - +.peertube.ai6yr.org
   - +.peertube.anduin.net
   - +.peertube.anon-kenkai.com
@@ -5267,13 +5144,11 @@ payload:
   - +.peertube.boger.dev
   - +.peertube.casually.cat
   - +.peertube.ch
-  - +.peertube.cipherbliss.com
+  - +.peertube.cif.su
   - +.peertube.cirkau.art
-  - +.peertube.cocamserverguild.com
   - +.peertube.communecter.org
   - +.peertube.cpy.re
   - +.peertube.dair-institute.org
-  - +.peertube.deadpilots.net
   - +.peertube.debian.social
   - +.peertube.designersethiques.org
   - +.peertube.dk
@@ -5288,9 +5163,11 @@ payload:
   - +.peertube.fourangrydachshunds.nohost.me
   - +.peertube.fr
   - +.peertube.gaialabs.ch
+  - +.peertube.gegeweb.eu
   - +.peertube.heise.de
   - +.peertube.helvetet.eu
   - +.peertube.hlpnet.dk
+  - +.peertube.in.ua
   - +.peertube.interhop.org
   - +.peertube.intrapology.com
   - +.peertube.iridescent.nz
@@ -5308,17 +5185,15 @@ payload:
   - +.peertube.livespotting.com
   - +.peertube.luanti.ru
   - +.peertube.lyceeconnecte.fr
-  - +.peertube.lyclpg.itereva.pf
   - +.peertube.marud.fr
   - +.peertube.meditationsteps.org
+  - +.peertube.mesnumeriques.fr
   - +.peertube.mit.edu
-  - +.peertube.monlycee.net
   - +.peertube.mpu.edu.mo
   - +.peertube.nadeko.net
   - +.peertube.netzbegruenung.de
   - +.peertube.nodja.com
   - +.peertube.nomagic.uk
-  - +.peertube.nwps.fi
   - +.peertube.opencloud.lu
   - +.peertube.openstreetmap.fr
   - +.peertube.party
@@ -5383,11 +5258,11 @@ payload:
   - +.peoplegroup.social
   - +.peoplemaking.games
   - +.perfumefan.jp
+  - +.periscope.numenaute.org
   - +.periscope.tv
   - +.perkins.pub
   - +.persadon.com
   - +.pet.tax
-  - +.petlover.eu.org
   - +.pets.contact
   - +.pf.elesoc.org
   - +.pf.korako.me
@@ -5410,7 +5285,6 @@ payload:
   - +.photog.social
   - +.photon.city
   - +.photos.grossermensch.eu
-  - +.photos.social
   - +.phparch.social
   - +.phpc.social
   - +.phpc.tv
@@ -5418,8 +5292,6 @@ payload:
   - +.physfluids.fr
   - +.physics.social
   - +.physik.cool
-  - +.phz.jp
-  - +.pi.dead.guru
   - +.piaf.stilobique.com
   - +.piaille.fr
   - +.pic.krashboyz.org
@@ -5429,6 +5301,7 @@ payload:
   - +.pics.regenpfeifer.net
   - +.pics.safegrow.eu
   - +.picto.anartist.org
+  - +.pictochat.net
   - +.pie.gravitywell.xyz
   - +.piefed.aurionblack.com
   - +.piefed.ca
@@ -5442,7 +5315,6 @@ payload:
   - +.piefed.social
   - +.piefed.wjs018.xyz
   - +.piefed.world
-  - +.piefed.zeromedia.vip
   - +.piefed.zip
   - +.piefeed.com
   - +.pieville.org
@@ -5511,6 +5383,7 @@ payload:
   - +.pire.artisanlogiciel.net
   - +.pisskey.io
   - +.piupiupiu.com.br
+  - +.pix.amassaro.eu
   - +.pix.anduin.net
   - +.pix.calculate.social
   - +.pix.closeuprussia.com
@@ -5526,7 +5399,6 @@ payload:
   - +.pix.test.fedi.monster
   - +.pix.trom.tf
   - +.pix.ururu.cloud
-  - +.pix.webvsn.com
   - +.pixaroid.de
   - +.pixel-food.com
   - +.pixel.art3mis.de
@@ -5551,6 +5423,7 @@ payload:
   - +.pixelfed.art
   - +.pixelfed.ashevillains.org
   - +.pixelfed.au
+  - +.pixelfed.automat.click
   - +.pixelfed.babb.no
   - +.pixelfed.bachgau.social
   - +.pixelfed.brainstormes.org
@@ -5569,21 +5442,18 @@ payload:
   - +.pixelfed.datenwall.synology.me
   - +.pixelfed.de
   - +.pixelfed.debian.social
-  - +.pixelfed.dev.br
   - +.pixelfed.dk
-  - +.pixelfed.dypres.eu
   - +.pixelfed.es
   - +.pixelfed.eskimo.com
   - +.pixelfed.eu
+  - +.pixelfed.eus
   - +.pixelfed.familiar.media
   - +.pixelfed.familie-berner.de
   - +.pixelfed.fftlt.net
   - +.pixelfed.fr
   - +.pixelfed.franjo.fr
-  - +.pixelfed.freespeech.club
   - +.pixelfed.furryfandom.me
   - +.pixelfed.global
-  - +.pixelfed.gohaveanewone.com
   - +.pixelfed.graal369.com
   - +.pixelfed.heavyrubberslave.com
   - +.pixelfed.helvetet.eu
@@ -5598,6 +5468,7 @@ payload:
   - +.pixelfed.lovetux.net
   - +.pixelfed.lt
   - +.pixelfed.mayer.rocks
+  - +.pixelfed.mesnumeriques.fr
   - +.pixelfed.moe
   - +.pixelfed.mrak.at
   - +.pixelfed.mrpetovan.com
@@ -5616,7 +5487,6 @@ payload:
   - +.pixelfed.raoull.org
   - +.pixelfed.recombo.com.br
   - +.pixelfed.redkgame.fr
-  - +.pixelfed.regularjessi.ca
   - +.pixelfed.ru
   - +.pixelfed.scot
   - +.pixelfed.sdmtube.fr
@@ -5633,6 +5503,7 @@ payload:
   - +.pixelfed.wizrey.com
   - +.pixelfed.wmcan.net
   - +.pixelfed.zipmartini.photography
+  - +.pixelfed.zwoelfdreifuenfundvierzig.net
   - +.pixelfedsweden.se
   - +.pixelfedup.social
   - +.pixelfeed.chaos-gp.social
@@ -5656,7 +5527,9 @@ payload:
   - +.pkm.social
   - +.pkteerium.xyz
   - +.pl.catboyindustries.co
+  - +.pl.chipmunk.land
   - +.pl.eragon.re
+  - +.pl.m0e.space
   - +.pl.starnix.network
   - +.pl.ugh.im
   - +.pl.wire.garden
@@ -5669,6 +5542,7 @@ payload:
   - +.play.cotv.org.br
   - +.play.dotlan.net
   - +.play.mittdata.se
+  - +.player.ojamajo.moe
   - +.plaza.vncp.it
   - +.please-dominate.me
   - +.pleroma.comix.gr
@@ -5676,6 +5550,7 @@ payload:
   - +.pleroma.envs.net
   - +.pleroma.foxarmy.org
   - +.pleroma.gjbserver.com
+  - +.pleroma.kwe-private.net
   - +.pleroma.lamp.wtf
   - +.pleroma.oleg.kim
   - +.pleroma.pch.net
@@ -5692,7 +5567,6 @@ payload:
   - +.plushies.social
   - +.plustodon.net
   - +.plwrtp.moonquake.name
-  - +.pmk.noflm.cc
   - +.pmth.us
   - +.pnoom.gallery
   - +.pnw-mastodon.com
@@ -5722,7 +5596,6 @@ payload:
   - +.pon.tv
   - +.pone.social
   - +.ponies.social
-  - +.ponjour.com
   - +.pony.social
   - +.pony.tube
   - +.popon.pptdn.jp
@@ -5744,7 +5617,6 @@ payload:
   - +.post.syobon.net
   - +.post.yourein.net
   - +.postb.org
-  - +.posthat.ca
   - +.postin.dumbgeon.gay
   - +.posting.onl
   - +.posts.dship.biz
@@ -5783,7 +5655,7 @@ payload:
   - +.prodromou.pub
   - +.program-theia.monster
   - +.programming.dev
-  - +.proit.org
+  - +.project-insanity.org
   - +.projectmushroom.social
   - +.pronounmail.com
   - +.prorocketeers.com
@@ -5804,7 +5676,6 @@ payload:
   - +.pt.gogreenit.net
   - +.pt.huegelstein.eu
   - +.pt.ilyamikcoder.com
-  - +.pt.rikkalab.net
   - +.pt.thishorsie.rocks
   - +.pt01.lehrerfortbildung-bw.de
   - +.pt8.dev.cyber4edu.org
@@ -5814,6 +5685,7 @@ payload:
   - +.pub.odekake.love
   - +.pub.str.rs
   - +.publicgood.social
+  - +.publichealth.space
   - +.publichouse.mensgardening.club
   - +.publicsquare.global
   - +.publicvideo.nl
@@ -5833,7 +5705,6 @@ payload:
   - +.puritan.pub
   - +.pushingelectrons.net
   - +.puz.fun
-  - +.pwp.space
   - +.px.eok.me
   - +.pxlfd.ca
   - +.pxlfd.plus
@@ -5855,7 +5726,6 @@ payload:
   - +.quack.social
   - +.quarium.xyz
   - +.quarteredcircle.net
-  - +.que.pasa.co
   - +.queef.social
   - +.queer.blahaj.solutions
   - +.queer.cool
@@ -5875,7 +5745,6 @@ payload:
   - +.r.nf
   - +.r.town
   - +.r1b.it
-  - +.r2.do
   - +.r3dnvmbr.xyz
   - +.racoon.social
   - +.radbloxia.online
@@ -5889,7 +5758,6 @@ payload:
   - +.rainpix.net
   - +.rainyme.ca
   - +.ramble.space
-  - +.ramen-fsm.eu.org
   - +.rankett.net
   - +.rants.au
   - +.raphus.social
@@ -5932,7 +5800,6 @@ payload:
   - +.redditmedia.com
   - +.redditstatic.com
   - +.reddthat.com
-  - +.redfuku.com
   - +.redkix.com
   - +.rednomono.lat
   - +.redpanda.pics
@@ -5984,14 +5851,11 @@ payload:
   - +.rightbay.se
   - +.rigor-mortis.nmrc.org
   - +.riin.fr
-  - +.rimworld.gallery
-  - +.rindo.garden
   - +.riskeratspizza.com
   - +.risonchu.social
   - +.rivals.space
   - +.riverwood.town
   - +.rknyman.net
-  - +.rlidea.com
   - +.rls.social
   - +.rngm-zakaecommu.fedicity.net
   - +.ro-mastodon.puyo.jp
@@ -5999,11 +5863,9 @@ payload:
   - +.rocha.social
   - +.rochka.club
   - +.rockcd.jp
-  - +.rockosbasilisk.com
   - +.rocksdb.net
   - +.rocktriste.club
   - +.rodent.life
-  - +.rogersfam.co
   - +.roke-island.club
   - +.rollenspiel.forum
   - +.rollenspiel.social
@@ -6033,8 +5895,8 @@ payload:
   - +.runakuwomte.wliageo.dev
   - +.runetx.ru
   - +.runtube.re
+  - +.runv.club
   - +.runx.zip
-  - +.rustearain.space
   - +.rustedneuron.com
   - +.ruxa.rumi-room.net
   - +.s-t.club
@@ -6056,14 +5918,15 @@ payload:
   - +.sajin.life
   - +.sakurajima.moe
   - +.sakurajima.social
-  - +.sakyey.kr
   - +.salmon-skin-roll-official.top
   - +.salmonjerky.net
   - +.saltylike.us
   - +.samenet.social
+  - +.samh.us
   - +.sammacbeth.eu
   - +.sammich.es
   - +.samplers.hal-contract.org
+  - +.samstodon.net
   - +.sandiegourbanists.com
   - +.sangeunahna.com
   - +.sangha.social
@@ -6079,7 +5942,6 @@ payload:
   - +.sauna.social
   - +.sauropods.win
   - +.sausage.social
-  - +.savageworlds.social
   - +.sayansi.social
   - +.sb17.space
   - +.sc-cdn.net
@@ -6096,7 +5958,6 @@ payload:
   - +.scaringtheho.es
   - +.scatto.social
   - +.schach.social
-  - +.schleicher.social
   - +.schleuss.online
   - +.schmaker.eu
   - +.schnauzer.social
@@ -6110,7 +5971,6 @@ payload:
   - +.science.social
   - +.sciencefictionspacecraft.social
   - +.sciences.social
-  - +.sciencp.work
   - +.scientificnetwork.de
   - +.scientists.today
   - +.scipost.social
@@ -6129,16 +5989,15 @@ payload:
   - +.sdf.land
   - +.seacow.social
   - +.seafoam.space
-  - +.seal.garden
   - +.seaofog.com
   - +.seaswallow.me
   - +.seattle.pink
   - +.sechtor.social
-  - +.secrets.brussels
   - +.securitycafe.ca
   - +.seediqbale.xyz
   - +.seeedstudio.social
   - +.segeln.social
+  - +.seglerinfo.social
   - +.seiro-residence.com
   - +.seka.pona.la
   - +.sekai-biyori.duckdns.org
@@ -6173,16 +6032,13 @@ payload:
   - +.shahu.ski
   - +.shakedown.social
   - +.shao.life
-  - +.shapesky.xsns.jp
   - +.share.tube
   - +.sharebright.net
   - +.shared.graphics
   - +.sharedblog.it
   - +.sharekola.ng
   - +.shark.community
-  - +.shark.octt.eu.org
   - +.shark.protogen.nexus
-  - +.sharkey.catgirlboobs.gay
   - +.sharkey.daddelwerk.net
   - +.sharkey.fancy.org.uk
   - +.sharkey.hopium.club
@@ -6200,7 +6056,6 @@ payload:
   - +.shigusegubu.club
   - +.shiina.cafe
   - +.shimobukure-chan.xsns.jp
-  - +.shinamikaidou42.com
   - +.shiro.dog
   - +.shitpisscum.mooo.com
   - +.shitpost.chayka43.ru
@@ -6211,7 +6066,6 @@ payload:
   - +.shiyi.lu.eu.org
   - +.shizuku.hawawa.io
   - +.shkey.cakestwix.com
-  - +.shmg.online
   - +.shoddy.site
   - +.shogi.pkkis.com
   - +.shopfacebook.com
@@ -6219,6 +6073,7 @@ payload:
   - +.shork.social
   - +.shortens.net
   - +.shouldagoneoffroad.com
+  - +.shout.3xd.eu
   - +.shredderfood.com
   - +.shredderfood.net
   - +.shrike.club
@@ -6235,10 +6090,12 @@ payload:
   - +.siengray.com
   - +.sigin.fo
   - +.sigmoid.social
+  - +.signalskey.signal-st.com
   - +.signers.online
   - +.signs.codes
   - +.silence.horse
   - +.silicon.moe
+  - +.siluma.blue
   - +.silverbay.space
   - +.silversword.online
   - +.simauzebra.xsns.jp
@@ -6251,14 +6108,12 @@ payload:
   - +.sivar.cafe
   - +.sixfeetup.social
   - +.sizecraft.social
-  - +.sizetube.com
   - +.sjtu.closed.social
-  - +.sk.girlthi.ng
+  - +.sk.a-catgirl.pet
   - +.sk.meowing.pet
   - +.sk.nomaakip.xyz
   - +.sk.petalgarden.link
   - +.sk.vore.media
-  - +.sk.vylion.com
   - +.sk.zehnvorne.social
   - +.skastodon.com
   - +.skaya.ligun.net
@@ -6269,7 +6124,6 @@ payload:
   - +.skunkhollow.tech
   - +.skvip.lol
   - +.sky-wave.fedicity.net
-  - +.sky.drago.moe
   - +.skyblog.tausendblum.site
   - +.slangenettet.pyjam.as
   - +.slashine.onl
@@ -6281,7 +6135,6 @@ payload:
   - +.slime-star-paradise.space
   - +.slime.computer
   - +.slime.land
-  - +.slop.social
   - +.sloppy-life.net
   - +.slrpnk.net
   - +.slut.town
@@ -6293,7 +6146,6 @@ payload:
   - +.smithtodon.org
   - +.smolhaj.social
   - +.smugcat.moe
-  - +.sn.rongyi.io
   - +.snabel.party
   - +.snabelen.no
   - +.snack.investments
@@ -6312,7 +6164,6 @@ payload:
   - +.snapmaps.com
   - +.snapp.social
   - +.sneakerwave.net
-  - +.sneed.social
   - +.snf-19213.ok-kno.grnetcloud.net
   - +.snipe.pics
   - +.snipesearch.video
@@ -6325,7 +6176,6 @@ payload:
   - +.sns.lemondouble.com
   - +.sns.lightnovel.jp
   - +.sns.mochimochi-planet.com
-  - +.sns.mouii.net
   - +.sns.ourt-ai.work
   - +.sns.wamom.f5.si
   - +.snssdk.com
@@ -6335,18 +6185,19 @@ payload:
   - +.soapbox.minaduki.dev
   - +.soc.bosio.info
   - +.soc.bosionet.it
+  - +.soc.citizen4.eu
   - +.soc.eli173.com
   - +.soc.jra.sh
   - +.soc.kvet.ch
   - +.soc.saiyajin.space
   - +.soc.schuerz.at
   - +.soc.spla.cat
-  - +.soc.webair.xyz
   - +.soc.zom.bi
   - +.soccer.forum
   - +.socel.net
   - +.sociabl.be
   - +.social-md.wunderground.com
+  - +.social-t.uibk.ac.at
   - +.social-test.sunet.se
   - +.social.0x705h.com
   - +.social.32mx.online
@@ -6364,7 +6215,6 @@ payload:
   - +.social.afront.org
   - +.social.ahlroos.me
   - +.social.akk.moe
-  - +.social.alteria.xyz
   - +.social.amichan.de
   - +.social.amsterdam.nl
   - +.social.anaproy.nl
@@ -6405,7 +6255,7 @@ payload:
   - +.social.blahaj.engineering
   - +.social.blazma.st
   - +.social.blind.software
-  - +.social.bloodedge.io
+  - +.social.blogpreston.co.uk
   - +.social.bloom.casa
   - +.social.boc47.org
   - +.social.boger.dev
@@ -6414,7 +6264,6 @@ payload:
   - +.social.bosunpkm.com
   - +.social.breizhcamp.org
   - +.social.brianenigma.com
-  - +.social.brush-and-tale.com
   - +.social.bund.de
   - +.social.butnot.today
   - +.social.c-moser.at
@@ -6432,6 +6281,7 @@ payload:
   - +.social.chatty.monster
   - +.social.chiefgyk3d.com
   - +.social.circl.lu
+  - +.social.cisnt.de
   - +.social.citad.org.ng
   - +.social.cizmar.net
   - +.social.cleverlibre.org
@@ -6449,7 +6299,6 @@ payload:
   - +.social.controlnet.space
   - +.social.coolmathgames.tech
   - +.social.coop
-  - +.social.cotto.dev
   - +.social.crablab.uk
   - +.social.crabs.life
   - +.social.cringecollective.io
@@ -6457,8 +6306,6 @@ payload:
   - +.social.cu2d.com
   - +.social.cute.engineering
   - +.social.cwts.nl
-  - +.social.cyber-pi.org
-  - +.social.cybre.town
   - +.social.dairydemon.net
   - +.social.dalostdog.com
   - +.social.darc.de
@@ -6467,7 +6314,6 @@ payload:
   - +.social.datasolace.com
   - +.social.dawgsec.com
   - +.social.dcomms.colnodo.apc.org
-  - +.social.dednet.co
   - +.social.del-c.net
   - +.social.delightfulapps.co
   - +.social.deltayeet.net
@@ -6482,14 +6328,11 @@ payload:
   - +.social.diachron.net
   - +.social.diehumanisten.de
   - +.social.diva.exchange
-  - +.social.dn42.us
-  - +.social.dog-s.global
   - +.social.doma.dev
   - +.social.doomtrain.org
   - +.social.drastical.tech
   - +.social.driscoll.co
   - +.social.dromografos.report
-  - +.social.dryan.com
   - +.social.ds106.us
   - +.social.dsmouse.net
   - +.social.duniter.org
@@ -6505,8 +6348,7 @@ payload:
   - +.social.eike.in
   - +.social.einfach-party-machen.de
   - +.social.elbespace.de
-  - +.social.electrafish.tech
-  - +.social.elitenklo.de
+  - +.social.emarhavil.com
   - +.social.emikzam.fr
   - +.social.energieincomune.com
   - +.social.epfl.ch
@@ -6597,7 +6439,6 @@ payload:
   - +.social.inhae.blog
   - +.social.inselleben.chat
   - +.social.interlunium.nl
-  - +.social.interordi.com
   - +.social.ipfire.org
   - +.social.iphodase.fr
   - +.social.iris.upc.edu
@@ -6625,7 +6466,6 @@ payload:
   - +.social.kontrollapparat.de
   - +.social.kryta.app
   - +.social.ksite.de
-  - +.social.ktzn.dev
   - +.social.kuester7.com
   - +.social.kyaru.xyz
   - +.social.kyiv.dcomm.net.ua
@@ -6635,6 +6475,7 @@ payload:
   - +.social.landshut.org
   - +.social.lansky.name
   - +.social.learntosolveit.com
+  - +.social.leinde.de
   - +.social.lfx.dev
   - +.social.librem.one
   - +.social.linodians.com
@@ -6644,7 +6485,6 @@ payload:
   - +.social.lol
   - +.social.lom.audio
   - +.social.lomia.uk
-  - +.social.longwing.us
   - +.social.looperlative.com
   - +.social.luca.run
   - +.social.ludepress.com
@@ -6680,6 +6520,7 @@ payload:
   - +.social.mkg20001.io
   - +.social.mobile-adenum.fr
   - +.social.mochi.academy
+  - +.social.modest.com
   - +.social.moment.at
   - +.social.mootech.eu
   - +.social.mrtoto.net
@@ -6691,27 +6532,22 @@ payload:
   - +.social.musing.studio
   - +.social.mygem88.com
   - +.social.mykolayiv.dcomm.net.ua
-  - +.social.nacka.io
   - +.social.naguski.pl
   - +.social.nah.re
   - +.social.narsol.org
   - +.social.nashchat.org
   - +.social.naun.stream
   - +.social.ndlug.org
-  - +.social.ndn.digital
   - +.social.nebula.lgbt
-  - +.social.nekoea.red
   - +.social.nekover.se
   - +.social.nerdhouse.io
   - +.social.nerdnet.ovh
   - +.social.nerdzoom.media
   - +.social.netlandish.com
-  - +.social.neuronal.ia.br
   - +.social.ngi.eu
   - +.social.nifeeden.com
   - +.social.nihil.gay
   - +.social.ninefives.technology
-  - +.social.niyawe.de
   - +.social.nobrainer.zone
   - +.social.noleron.com
   - +.social.noparking.net
@@ -6726,12 +6562,10 @@ payload:
   - +.social.oevents.co.za
   - +.social.okoyono.de
   - +.social.older-gamers.eu
-  - +.social.onlinesession.app
   - +.social.onnenai.cc
   - +.social.openinfra.dev
   - +.social.openrightsgroup.org
   - +.social.opensource.org
-  - +.social.opuadm.com
   - +.social.ordinal.garden
   - +.social.oshan.studio
   - +.social.ouest-france.fr
@@ -6743,7 +6577,6 @@ payload:
   - +.social.pearqueendom.online
   - +.social.penguinability.net
   - +.social.penzberg.me
-  - +.social.periodismoindependiente.org
   - +.social.perspective-daily.de
   - +.social.phantanews.de
   - +.social.photography
@@ -6757,12 +6590,12 @@ payload:
   - +.social.podsnack.se
   - +.social.poketube.fun
   - +.social.politicaconciencia.org
-  - +.social.possums.gdn
   - +.social.postomo.de
   - +.social.pozrisi.sk
   - +.social.praxis.nyc
   - +.social.prepedia.org
   - +.social.progressnownm.org
+  - +.social.protopia.community
   - +.social.pseudo-whiskey.bar
   - +.social.publicspaces.net
   - +.social.pupsplus.fans
@@ -6779,6 +6612,7 @@ payload:
   - +.social.redflag.ps
   - +.social.regenpfeifer.net
   - +.social.reutlingen.university
+  - +.social.revoada.org
   - +.social.rheinland.international
   - +.social.rickelobe.com
   - +.social.ridetrans.it
@@ -6843,7 +6677,6 @@ payload:
   - +.social.tchncs.de
   - +.social.tdld.org
   - +.social.team-prism.rocks
-  - +.social.teb.sex.pl
   - +.social.technology
   - +.social.techreclaimers.club
   - +.social.tedium.co
@@ -6863,7 +6696,6 @@ payload:
   - +.social.tinygo.org
   - +.social.tpapak.com
   - +.social.tr0llhoehle.de
-  - +.social.transsafety.network
   - +.social.treehouse.systems
   - +.social.trojaner.dev
   - +.social.troll.academy
@@ -6872,14 +6704,13 @@ payload:
   - +.social.tulsa.ok.us
   - +.social.tupo.space
   - +.social.typica.us
-  - +.social.ucc.au
   - +.social.ugoday.co
   - +.social.uibk.ac.at
   - +.social.uitsmijter.io
   - +.social.uji.es
-  - +.social.ultimaterez.com
   - +.social.umoja.it
   - +.social.undrground.org
+  - +.social.uni-muenster.de
   - +.social.unturf.com
   - +.social.uprootnutrition.com
   - +.social.ursa.nz
@@ -6891,6 +6722,7 @@ payload:
   - +.social.vgiamp.moe
   - +.social.vir.group
   - +.social.viss.us
+  - +.social.vissfamily.com
   - +.social.vivaldi.net
   - +.social.vlhl.dev
   - +.social.vocedemos.org
@@ -6898,7 +6730,6 @@ payload:
   - +.social.w7f.eu
   - +.social.walnutquacks.net
   - +.social.wastedalpaca.wtf
-  - +.social.webvsn.com
   - +.social.wedistribute.org
   - +.social.whydoesntmycode.work
   - +.social.wickedsalem.com
@@ -6914,7 +6745,6 @@ payload:
   - +.social.x4s.it
   - +.social.xboxdev.com
   - +.social.xenofem.me
-  - +.social.xfour.co.uk
   - +.social.xinghaizhandui.com
   - +.social.xwiki.com
   - +.social.y-gallery.net
@@ -6945,10 +6775,8 @@ payload:
   - +.society.oftrolls.com
   - +.socorro.social
   - +.sofre.ch
-  - +.softglow.blue
   - +.softnoise.space
   - +.softwaremill.social
-  - +.solarcene.community
   - +.solarpunk.moe
   - +.solarsystem.social
   - +.solarsystem.video
@@ -6956,7 +6784,6 @@ payload:
   - +.solent.social
   - +.solidcharity.net
   - +.solutionpoint.in
-  - +.somamis.it
   - +.some.hacklab.fi
   - +.someone.elses.computer
   - +.someplace.social
@@ -6971,7 +6798,6 @@ payload:
   - +.sopadeletras.club
   - +.soph.zip
   - +.sopuli.xyz
-  - +.soratomo.info
   - +.sorgatronmedia.social
   - +.sosyal.mavzer.org
   - +.sota.sotamedia.org
@@ -6985,7 +6811,6 @@ payload:
   - +.spaceplace.jonathancandler.com
   - +.spacerslike.us
   - +.spacetraveler.work
-  - +.spaceup.city
   - +.spacey.space
   - +.spanklit.com
   - +.sparrow.cs.uni-magdeburg.de
@@ -7009,20 +6834,18 @@ payload:
   - +.spook.tube
   - +.spookygirl.boo
   - +.spookykitties.com
-  - +.spookytoybox.xsns.jp
   - +.spoonie.community
   - +.spore.social
   - +.sportsfacebook.com
   - +.sportsfeed.me
   - +.sportstream.com
-  - +.sprout.uguisuiro.com
   - +.spurlock.social
   - +.squad.town
-  - +.squatch.online
   - +.squawk.mytransponder.com
   - +.squawk.social
   - +.squeak.games
   - +.squeak.social
+  - +.squid.cafe
   - +.srs484.com
   - +.stack.black
   - +.staging.fedipass.social
@@ -7037,7 +6860,6 @@ payload:
   - +.stctp.zone
   - +.steelfeed.de
   - +.stefanbohacek.online
-  - +.stellanaut.net
   - +.stellaria.network
   - +.stelpolva.moe
   - +.stereo.kenobit.it
@@ -7066,7 +6888,6 @@ payload:
   - +.streamsource.video
   - +.streetphotography.social
   - +.streetwi.se
-  - +.studiocms.io
   - +.stuttgart.social
   - +.style.land
   - +.suarez.photos
@@ -7078,6 +6899,7 @@ payload:
   - +.subs4social.xyz
   - +.subversive.zone
   - +.succubi.services
+  - +.sudhirpanda.com
   - +.sueden.social
   - +.suffigo.com
   - +.sugarplanet.hotoast.cc
@@ -7085,7 +6907,6 @@ payload:
   - +.sukebe.hostdon.ne.jp
   - +.suma-ev.social
   - +.sumeragi.work
-  - +.summary.ink
   - +.sunbeam.city
   - +.suncoast.dev
   - +.sunny.garden
@@ -7103,22 +6924,20 @@ payload:
   - +.suppo.fi
   - +.supportfacebook.com
   - +.surf.cyberspace.club
-  - +.surgeons.social
   - +.surlaterre.org
   - +.surreptitious.ly
   - +.sushi.ski
   - +.sutemos.lt
+  - +.suwi.la
   - +.suya.place
   - +.sv1.in-deep.blue
   - +.sw-development-is.social
-  - +.swannrack.tv
   - +.swecyb.com
   - +.swg-empire.de
   - +.swingset.social
   - +.swiss.social
   - +.swissodon.ch
   - +.swisttal.social
-  - +.swurl.land
   - +.syasai.club
   - +.sydfyn.social
   - +.sylvesfamily.com
@@ -7143,10 +6962,8 @@ payload:
   - +.t3n.social
   - +.tablegame.mstdn.cloud
   - +.tabletop.social
-  - +.tachyon.rintyuu.dev
   - +.tacobelllabs.net
   - +.tagpush.app
-  - +.taicang.dpdns.org
   - +.taiwan.wtf
   - +.takanoriskey.toppu.jp
   - +.takeko.monster
@@ -7156,10 +6973,8 @@ payload:
   - +.tale.violaine.xyz
   - +.talk.balfolk.social
   - +.talk.cocoahippo.net
-  - +.talk.dearokasa.com
   - +.talk.digerty.com
   - +.talk.mls20.de
-  - +.talk.stayas.one
   - +.talka.social
   - +.talkedabout.social
   - +.talking.dev
@@ -7200,7 +7015,6 @@ payload:
   - +.tech.lgbt
   - +.tech.pr0n.pl
   - +.techdon.dev
-  - +.techeasy.org
   - +.techfieldday.net
   - +.techhangout.social
   - +.techhub.social
@@ -7209,7 +7023,6 @@ payload:
   - +.technomusicology.club
   - +.techopolis.social
   - +.techpolicy.social
-  - +.techtett.de
   - +.techtoots.com
   - +.teh.entar.net
   - +.tekkadon.manimani.cc
@@ -7240,7 +7053,6 @@ payload:
   - +.test2.lemmy.ddenis.info
   - +.tester.social
   - +.texasobserver.social
-  - +.text.andreasschoedl.de
   - +.text.tchncs.de
   - +.textes.pistache.land
   - +.tfbnw.net
@@ -7250,7 +7062,6 @@ payload:
   - +.the.kenphused.cafe
   - +.the.voiceover.bar
   - +.the.webm.ink
-  - +.the.writers.in.wrong.city
   - +.the.zymocosm.com
   - +.the9thcircle.club
   - +.theapex.social
@@ -7332,7 +7143,6 @@ payload:
   - +.timesink.p3nguin.org
   - +.timetheft.rip
   - +.timeyak.com
-  - +.timothycreates.com
   - +.tincanphone.club
   - +.tinnies.club
   - +.tiny.tilde.website
@@ -7382,6 +7192,7 @@ payload:
   - +.toot.finfur.net
   - +.toot.foundation
   - +.toot.funami.tech
+  - +.toot.furry.industries
   - +.toot.gaiac.io
   - +.toot.garden
   - +.toot.gemeinschaffen.com
@@ -7394,11 +7205,13 @@ payload:
   - +.toot.io
   - +.toot.jimmygulp.co.uk
   - +.toot.kif.rocks
+  - +.toot.kiwi
   - +.toot.kotocoop.org
   - +.toot.kuba-orlik.name
   - +.toot.lat
   - +.toot.legacycode.rocks
   - +.toot.lgbt
+  - +.toot.li
   - +.toot.lv
   - +.toot.majorshouse.com
   - +.toot.me.uk
@@ -7429,7 +7242,6 @@ payload:
   - +.tootbot.org
   - +.tooter.sftn.eu
   - +.tooter.social
-  - +.tooting.cc
   - +.tooting.ch
   - +.tootr.co
   - +.toots.ch
@@ -7449,7 +7261,6 @@ payload:
   - +.topspicy.social
   - +.toque.town
   - +.torchmc.ru
-  - +.torikago-suki.net
   - +.torishiro.com
   - +.torment.nexus
   - +.torsi.ca
@@ -7476,6 +7287,7 @@ payload:
   - +.triggeron.net
   - +.trilobite.space
   - +.tristagram.pictures
+  - +.trivia.to
   - +.trobada.social
   - +.troet.burg-halle.de
   - +.troet.cafe
@@ -7497,7 +7309,6 @@ payload:
   - +.trystero.social
   - +.tschopp.net
   - +.tsukihi.me
-  - +.tsundere.love
   - +.tt.vvxq.ca
   - +.ttlivecdn.com
   - +.ttlivecdn.com.c.bytefcdn-oversea.com
@@ -7516,6 +7327,7 @@ payload:
   - +.tube-maternelle.apps.education.fr
   - +.tube-numerique-educatif.apps.education.fr
   - +.tube-sciences-technologies.apps.education.fr
+  - +.tube.3xd.eu
   - +.tube.anjara.eu
   - +.tube.aquilenet.fr
   - +.tube.area404.cloud
@@ -7527,12 +7339,12 @@ payload:
   - +.tube.calculate.social
   - +.tube.cara.news
   - +.tube.chaoszone.tv
+  - +.tube.communia.org
   - +.tube.contactsplus.live
   - +.tube.cosmicflow.space
   - +.tube.crapaud-fou.org
   - +.tube.cyano.at
   - +.tube.dcs0.hu
-  - +.tube.dev.displ.eu
   - +.tube.distrilab.fr
   - +.tube.ebin.club
   - +.tube.eggmoe.de
@@ -7541,7 +7353,6 @@ payload:
   - +.tube.erzbistum-hamburg.de
   - +.tube.extinctionrebellion.fr
   - +.tube.fdn.fr
-  - +.tube.fede.re
   - +.tube.fediverse.at
   - +.tube.fediverse.games
   - +.tube.felinn.org
@@ -7558,7 +7369,6 @@ payload:
   - +.tube.grap.coop
   - +.tube.grin.hu
   - +.tube.helpsolve.org
-  - +.tube.hoga.fr
   - +.tube.inlinestyle.it
   - +.tube.interhacker.space
   - +.tube.interior.edu.uy
@@ -7583,8 +7393,10 @@ payload:
   - +.tube.oisux.org
   - +.tube.opentech-auc.org
   - +.tube.org.il
+  - +.tube.p2p.legal
   - +.tube.penzberg.me
   - +.tube.picasoft.net
+  - +.tube.portes-imaginaire.org
   - +.tube.pustule.org
   - +.tube.raccoon.quest
   - +.tube.rbg-l.de
@@ -7634,12 +7446,14 @@ payload:
   - +.turath.tn
   - +.turbotime.turboteam.xyz
   - +.turtleisland.social
+  - +.tusky.maildog.ru
   - +.tutoteket.no
   - +.tutter.org
   - +.tutu.social
   - +.tutut.delire.party
   - +.tux.social
   - +.tv.404again.com
+  - +.tv.atmx.ca
   - +.tv.cuates.net
   - +.tv.dyne.org
   - +.tv.filmfreedom.net
@@ -7707,8 +7521,7 @@ payload:
   - +.ublog.kimapr.net
   - +.ublog.tech
   - +.ubuntu.social
-  - +.uchinokoskey.com
-  - +.uchu-teien.com
+  - +.ucb.social
   - +.uddannelse.social
   - +.udon.icu
   - +.uesantandreu.social
@@ -7717,7 +7530,6 @@ payload:
   - +.ug4v.com
   - +.uhouho.life
   - +.ukadon.shillest.net
-  - +.ukraine.rs
   - +.ukrainian.network
   - +.uksocial.net
   - +.uldegrova.com
@@ -7742,7 +7554,6 @@ payload:
   - +.univention.social
   - +.universeodon.com
   - +.universites.social
-  - +.unnerv.jp
   - +.unreachable.cloud
   - +.unredacted.social
   - +.unstable.icu
@@ -7786,8 +7597,9 @@ payload:
   - +.vapers.jp
   - +.varese.social
   - +.vargar.org
+  - +.varis.tv
+  - +.varishangout.net
   - +.vault76.pikaser.net
-  - +.vebinet.com
   - +.vedimak.ru
   - +.vee.seedy.cc
   - +.veedeo.org
@@ -7795,10 +7607,12 @@ payload:
   - +.veganism.social
   - +.venner.network
   - +.veraf.is
+  - +.verbraucherzentrale.social
   - +.verhu.xyz
   - +.verkejo.vulpo.sh
   - +.verse.averagedood.xyz
   - +.veterinary.education
+  - +.vex.quest
   - +.vgg.lol
   - +.vhs.absturztau.be
   - +.vhs.social
@@ -7812,12 +7626,11 @@ payload:
   - +.vid.samtripoli.com
   - +.vid.ttwsyfree.org
   - +.video.383.su
+  - +.video.abraum.de
   - +.video.administrieren.net
   - +.video.ados.accoord.fr
   - +.video.adullact.org
   - +.video.anartist.org
-  - +.video.antopie.org
-  - +.video.arghacademy.org
   - +.video.asonix.dog
   - +.video.audiovisuel-participatif.org
   - +.video.barcelo.ynh.fr
@@ -7842,6 +7655,7 @@ payload:
   - +.video.emergeheart.info
   - +.video.europalestine.com
   - +.video.fabriquedelatransition.fr
+  - +.video.firehawk-systems.com
   - +.video.folkdata.se
   - +.video.fosshq.org
   - +.video.fuss.bz.it
@@ -7860,12 +7674,10 @@ payload:
   - +.video.infojournal.fr
   - +.video.ipng.ch
   - +.video.k2pk.com
-  - +.video.kinkyboyspodcast.com
   - +.video.lern.link
   - +.video.liberta.vip
   - +.video.linux.it
   - +.video.linuxtrent.it
-  - +.video.logansimic.com
   - +.video.lowtechlab.org
   - +.video.lqdn.fr
   - +.video.macver.org
@@ -7874,6 +7686,7 @@ payload:
   - +.video.medienzentrum-harburg.de
   - +.video.megaphone.news
   - +.video.mobile-adenum.fr
+  - +.video.mshparisnord.fr
   - +.video.mttv.it
   - +.video.mundodesconocido.com
   - +.video.na-prostem.si
@@ -7893,7 +7706,6 @@ payload:
   - +.video.procolix.eu
   - +.video.publicspaces.net
   - +.video.querdenken-711.de
-  - +.video.quibcoding.fr
   - +.video.r3s.nrw
   - +.video.resolutions.it
   - +.video.retroedge.tech
@@ -7917,7 +7729,9 @@ payload:
   - +.video2.jigmedatse.com
   - +.videohaven.com
   - +.videos-libr.es
+  - +.videos-passages.huma-num.fr
   - +.videos.adhocmusic.com
+  - +.videos.ahp-numerique.fr
   - +.videos.alamaisondulibre.org
   - +.videos.apprendre-delphi.fr
   - +.videos.cemea.org
@@ -8050,7 +7864,6 @@ payload:
   - +.watch.otherwise.one
   - +.watchanimeattheoffice.com
   - +.waxmyrtle.org
-  - +.wayfarer.teacrumbs.com
   - +.weague.awful.cloud
   - +.weatherishappening.network
   - +.web-instagram.net
@@ -8077,7 +7890,6 @@ payload:
   - +.wf.dranik.party
   - +.wf.kawa-kun.com
   - +.wf.lavatech.top
-  - +.wf.sofita.noho.st
   - +.whatcom.social
   - +.wheeli.social
   - +.whemic.xyz
@@ -8121,7 +7933,6 @@ payload:
   - +.woke.city
   - +.wokka.be
   - +.wolfdo.gg
-  - +.wolfhaus.me
   - +.woman.ru
   - +.wondering.land
   - +.wonkodon.com
@@ -8129,6 +7940,7 @@ payload:
   - +.woodwideweb.social
   - +.woodworking.group
   - +.woof.group
+  - +.woof.monster
   - +.woof.tech
   - +.word.undeadnetwork.de
   - +.wordnik.social
@@ -8156,15 +7968,13 @@ payload:
   - +.write.medienzentrum.rocks
   - +.write.midov.pl
   - +.write.n0el.org
-  - +.write.naln1.ca
   - +.write.otter.homes
   - +.write.outer.tf
   - +.write.storydragon.nl
   - +.write.szkod.ovh
   - +.write.tildeverse.org
   - +.write.trees.st
-  - +.write.ultimaterez.com
-  - +.write.zemestan.de
+  - +.write.underworld.fr
   - +.writeas.com
   - +.writeas.madjo.xyz
   - +.writefreely.ch
@@ -8172,7 +7982,6 @@ payload:
   - +.writefreely.pl
   - +.writefreely.shultz.ynh.fr
   - +.writefreely.stage.anoxinon.de
-  - +.writer.oliphant.social
   - +.writersaur.us
   - +.writing.exchange
   - +.writing.transient.me.uk
@@ -8197,7 +8006,6 @@ payload:
   - +.wxw.cat
   - +.wxw.moe
   - +.wyrdsweb.net
-  - +.wyrm.cutepenguin.fans
   - +.x.com
   - +.x.continuity.space
   - +.x.discut.org
@@ -8234,7 +8042,6 @@ payload:
   - +.xn--s8w913fdga.chn.moe
   - +.xn--y9a6bah4ck.xn--y9a3aq
   - +.xn--y9aey5fdz.xn--y9a3aq
-  - +.xnode.chat
   - +.xnologin.com
   - +.xogium.me
   - +.xoqq.ch
@@ -8244,7 +8051,6 @@ payload:
   - +.xxivproduction.video
   - +.xxx-stg.azyobuzi.net
   - +.xxx.azyobuzi.net
-  - +.yaktube.yakhub.com.tr
   - +.yakumo.foundation
   - +.yakyudon.net
   - +.yamabi.co
@@ -8276,11 +8082,9 @@ payload:
   - +.yukari.cafe
   - +.yumema.link
   - +.yumesuki.net
-  - +.yumisskey.xsns.jp
   - +.yumk.xyz
   - +.yuri.doll.gl
   - +.yuri.garden
-  - +.yurigasaki.com
   - +.yuuk1.jp
   - +.yuzzzkey.tiekayo.net
   - +.yyc.bike
@@ -8293,7 +8097,6 @@ payload:
   - +.zechub.social
   - +.zegheteens.nl
   - +.zelk.space
-  - +.zensky-pj.com
   - +.zenyasai.g-fukurowl.club
   - +.zeppelin.flights
   - +.zeroes.ca
@@ -8302,7 +8105,6 @@ payload:
   - +.zhihu.com
   - +.zhimg.com
   - +.zhub.link
-  - +.zia.io
   - +.zijber.nl
   - +.zijieapi.com
   - +.zirk.us
