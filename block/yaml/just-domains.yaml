@@ -421,6 +421,7 @@ payload:
   - +.decagames.com
   - +.deckbrew.xyz
   - +.decrypt.day
+  - +.deepai.org
   - +.deepl.com
   - +.deepstatemap.live
   - +.deezer.com
@@ -1247,6 +1248,7 @@ payload:
   - +.octopart.com
   - +.octopus.do
   - +.oculus.com
+  - +.offstep.com
   - +.ohmyswift.ru
   - +.oi.legal
   - +.okx.com
@@ -1427,6 +1429,7 @@ payload:
   - +.qoder.com
   - +.qt.io
   - +.qualcomm.com
+  - +.qualtrics.com
   - +.quickbooksconnect.com
   - +.quicknode.com
   - +.quiver.ai
@@ -2109,7 +2112,6 @@ payload:
   - +.xvideos-cdn.com
   - +.xvideos.com
   - +.yachtsbt.com
-  - +.yahoo.com
   - +.yande.re
   - +.yeggi.com
   - +.yithemes.com
@@ -2125,6 +2127,7 @@ payload:
   - +.youtubeembeddedplayer.googleapis.com
   - +.youtubei.googleapis.com
   - +.youtubekids.com
+  - +.ypncdn.com
   - +.yt-video-upload.l.google.com
   - +.yt.be
   - +.yt3.googleusercontent.com
