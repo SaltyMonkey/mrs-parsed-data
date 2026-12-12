@@ -137,10 +137,10 @@ payload:
   - +.live-video-log16-normal-useast2a.tiktokv.eu
   - +.live-video-log16-normal-useast5.tiktokv.us
   - +.live-video-log16-normal-useastred.tiktokv.eu
+  - +.location-i18n.tiktok.com
   - +.location-i18n.tiktokv.com
   - +.location-ie.tiktokv.eu
   - +.location-sg.tiktokv.com
-  - +.location-ttp2.tiktokv.eu
   - +.location-ttp2.tiktokv.us
   - +.location-ttp2.tiktokw.eu
   - +.location-ttp2.tiktokw.us
@@ -181,7 +181,6 @@ payload:
   - +.log-ru.tiktokv.com
   - +.log-sg.capcutapi.com
   - +.log-snssdk.tiktokv-us.com
-  - +.log-tiktok.byteoversea.net
   - +.log-v2-boot.capcutapi.com
   - +.log-va-useast2a.tiktokv.com
   - +.log-va.capcutapi.com
@@ -217,6 +216,7 @@ payload:
   - +.log19-applog-useast2a.tiktokv.com
   - +.log19-applog-useast5.us.tiktokv.com
   - +.log19-normal-alisg.tiktokv.com
+  - +.log19-normal-alisg.tiktokv.com.www.sterenwifi.com
   - +.log19-normal-no1a.tiktokv.eu
   - +.log19-normal-useast1a.tiktokv.com
   - +.log19-normal-useast2a.tiktokv.com
@@ -236,10 +236,6 @@ payload:
   - +.log22-normal-zr.tiktokv.com
   - +.log22-normal.capcutapi.com
   - +.log22-normal.tiktokv.com
-  - +.log3-normal-c-alisg.tiktokv.com
-  - +.log3-normal-c-alisg.tiktokv.com.w.kunlunsl.com
-  - +.log3-normal-c-useast1a.tiktokv.com
-  - +.log3-normal-c-useast1a.tiktokv.com.w.kunlunsl.com
   - +.log31-normal-alisg.tiktokv.com
   - +.log31-normal-no1a.tiktokv.eu
   - +.log31-normal-sg.capcutapi.com
@@ -285,7 +281,6 @@ payload:
   - +.mcs-ie.tiktokw.eu
   - +.mcs-ie2.tiktokw.eu
   - +.mcs-normal-sg.capcutapi.com
-  - +.mcs-tiktok.byteoversea.net
   - +.mcs-ttp2.tiktokv.us
   - +.mcs-ttp2.us.tiktok.com
   - +.mcs-v2-boot.capcutapi.com

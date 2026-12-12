@@ -12,6 +12,7 @@ payload:
   - +.anthropic.team
   - +.antigravity-unleash.goog
   - +.antigravity.google
+  - +.antigravity.google.com
   - +.antspace.dev
   - +.anythingllm.com
   - +.arena.ai
@@ -167,6 +168,7 @@ payload:
   - +.proactivebackend-pa.googleapis.com
   - +.qoder.com
   - +.qwen.ai
+  - +.qwen.com
   - +.qwenlm.ai
   - +.robinfrontend-pa.googleapis.com
   - +.searchgpt.com
@@ -190,10 +192,15 @@ payload:
   - +.youmind.com
   - +.youmind.site
   - ai.google.dev
+  - aicode.clients.google.com
+  - aicode.clients6.google.com
+  - alkalicore-pa.clients.google.com
   - alkalicore-pa.clients6.google.com
+  - alkalimakersuite-pa.clients.google.com
   - alkalimakersuite-pa.clients6.google.com
   - antigravity-pa.googleapis.com
   - antigravity.googleapis.com
+  - antigravity.static.usercontent.goog
   - appsgenaiserver-pa.clients.google.com
   - appsgenaiserver-pa.clients6.google.com
   - appsgenaiserver-pa.googleapis.com
@@ -227,4 +234,5 @@ payload:
   - production-copilot-host-westus.webpubsub.azure.com
   - production-openaicom-storage.azureedge.net
   - servd-anthropic-website.b-cdn.net
+  - webchannel-alkalimakersuite-pa.clients.google.com
   - webchannel-alkalimakersuite-pa.clients6.google.com
