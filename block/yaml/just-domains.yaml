@@ -157,12 +157,14 @@ payload:
   - +.austrian.com
   - +.auth.hpe.com
   - +.auth.xboxlive.com
+  - +.auth0.com
   - +.autocad.com
   - +.autodesk.com
   - +.autodesk.eu
   - +.autodesk.net
   - +.autodesk360.com
   - +.av-connection.com
+  - +.avidemux.org
   - +.avira.com
   - +.awsstatic.com
   - +.awswaf.com
@@ -916,6 +918,8 @@ payload:
   - +.jskor.ill.in.ua
   - +.jut-su.net
   - +.jut.su
+  - +.jwplayer.com
+  - +.jwpsrv.com
   - +.kaktus.media
   - +.kaleido.ai
   - +.kamadojoe.com
