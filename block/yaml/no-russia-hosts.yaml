@@ -5,17 +5,23 @@ payload:
   - +.6pm.com
   - +.8chan.moe
   - +.aave.com
+  - +.abb.com
+  - +.abercrombie.com
   - +.activestate.com
   - +.acurapartswarehouse.com
   - +.adafruit.com
   - +.adam-audio.com
+  - +.adidas.com
   - +.adobe.io
+  - +.ads.reddit.com
   - +.adtran.com
   - +.advantech.com
   - +.affinity.studio
   - +.agar.io
   - +.ahrefs.com
   - +.airbrake.io
+  - +.aircanada.com
+  - +.akc.org
   - +.akkadia.org
   - +.alberta.ca
   - +.algolia.com
@@ -27,6 +33,7 @@ payload:
   - +.amazfitwatchfaces.com
   - +.amazon.com
   - +.amd.com
+  - +.amplitude.com
   - +.analog.com
   - +.andrevi.ch
   - +.angryemailtranslator.com
@@ -77,7 +84,11 @@ payload:
   - +.bosch-home.com
   - +.bosch-home.com.sg
   - +.bosch-professional.com
+  - +.bosch.com
   - +.bosch.de
+  - +.boschaftermarket.com
+  - +.boschautoparts.com
+  - +.boschdiagnostics.com
   - +.bradyid.com
   - +.brave.com
   - +.brawlstarsgame.com
@@ -86,6 +97,7 @@ payload:
   - +.broadcom.com
   - +.broccolionline.jp
   - +.bsh-group.com
+  - +.btod.com
   - +.buf.build
   - +.bumble.com
   - +.buymeacoffee.com
@@ -98,12 +110,16 @@ payload:
   - +.canva.dev
   - +.capacitorjs.com
   - +.capcut.com
+  - +.carrefouruae.com
   - +.cdromance.org
+  - +.cdw.com
   - +.census.gov
   - +.certifytheweb.com
   - +.cesium.com
   - +.cgtrader.com
+  - +.chainreactioncycles.com
   - +.chaos.com
+  - +.charge-test.com
   - +.chatfuel.com
   - +.chipestimate.com
   - +.cici.com
@@ -126,6 +142,7 @@ payload:
   - +.cohere.com
   - +.comazo.de
   - +.completeaccess.audio
+  - +.contabo.com
   - +.coolserver-coolleo.com
   - +.copernicus.eu
   - +.corecode.io
@@ -133,11 +150,14 @@ payload:
   - +.corsair.com
   - +.coursera.com
   - +.cpu-monkey.com
+  - +.credly.com
   - +.crowdstrike.com
   - +.crunchbase.com
   - +.crunchyroll.com
   - +.csagroup.org
   - +.cuny.edu
+  - +.cursor.sh
+  - +.customer.io
   - +.cvedetails.com
   - +.cybersecurity-help.cz
   - +.daemon-tools.cc
@@ -149,6 +169,7 @@ payload:
   - +.deepsource.com
   - +.deepsource.io
   - +.deezer.com
+  - +.defense.gov
   - +.dell.com
   - +.dellcdn.com
   - +.delltechnologies.com
@@ -166,11 +187,13 @@ payload:
   - +.digikeyassets.com
   - +.dinamicagenerale.com
   - +.disctech.com
+  - +.disneyplus.com
   - +.dnb.com
   - +.dogpile.com
   - +.dola.com
   - +.dolby.com
   - +.drivesaversdatarecovery.com
+  - +.ducati.com
   - +.dyson.ae
   - +.dyson.at
   - +.dyson.be
@@ -247,6 +270,8 @@ payload:
   - +.etsy.com
   - +.euro.com.pl
   - +.evike.com
+  - +.exchanger.bits.media
+  - +.extra-awards.com
   - +.extremetech.com
   - +.familysearch.org
   - +.fanatical.com
@@ -259,10 +284,13 @@ payload:
   - +.filehippo.com
   - +.findagrave.com
   - +.fireworks.ai
+  - +.fivetran.com
   - +.flexpool.io
   - +.flourish.studio
   - +.fls.guru
   - +.fluke.com
+  - +.flukenetworks.com
+  - +.fncstatic.com
   - +.formula1.com
   - +.fortiguard.com
   - +.fortinet.com
@@ -277,16 +305,19 @@ payload:
   - +.freescale.com
   - +.fujitsu.com
   - +.futurelearn.com
+  - +.fxnetworks.com
   - +.g2a.com
   - +.g711.org
   - +.gambody.com
   - +.game-info.wiki
   - +.game.co.uk
   - +.game8.co
+  - +.gameloft.com
   - +.gamestop.com
   - +.gateway.pinata.cloud
   - +.genspark.ai
   - +.geospy.ai
+  - +.getoutline.com
   - +.getsafeonline.org
   - +.ghidra-sre.org
   - +.gitlab.com
@@ -294,7 +325,9 @@ payload:
   - +.gmplib.org
   - +.gmu.edu
   - +.gmv.com
+  - +.gofund.me
   - +.gofundme.com
+  - +.gonift.com
   - +.google.dev
   - +.gov.ua
   - +.grafana.com
@@ -311,11 +344,18 @@ payload:
   - +.hashflare.io
   - +.hashicorp.com
   - +.hashkey.com
+  - +.hbomax.com
+  - +.hc-ping.com
+  - +.hchk.io
   - +.healthline.com
   - +.hex-rays.com
+  - +.hollisterco.com
   - +.home-connect.cn
   - +.home-connect.com
+  - +.home.by.me
   - +.hostinger.com
+  - +.hotels.com
+  - +.housebrand.com
   - +.hpe.com
   - +.httptoolkit.com
   - +.humblebundle.com
@@ -326,6 +366,7 @@ payload:
   - +.ibm.com
   - +.icd10data.com
   - +.idtech.services
+  - +.iedb.org
   - +.iherb.com
   - +.ikea.com
   - +.imagecache365.com
@@ -485,10 +526,12 @@ payload:
   - +.intel.yt
   - +.intellij.net
   - +.intellipaat.com
+  - +.intuit.com
   - +.intuitibits.com
   - +.ioactive.com
   - +.iperf3serverlist.net
   - +.jabra.com
+  - +.jamf.com
   - +.jetbrains.ai
   - +.jetbrains.com
   - +.jetbrains.space
@@ -510,10 +553,13 @@ payload:
   - +.last.fm
   - +.launchpad.io
   - +.ldoceonline.com
+  - +.legalshield.com
   - +.lego.com
   - +.leica-geosystems.com
   - +.lenso.ai
   - +.letyshops.com
+  - +.lib.rs
+  - +.lidarr.audio
   - +.lightburnsoftware.com
   - +.lightning.ai
   - +.linear.app
@@ -526,6 +572,7 @@ payload:
   - +.londonstockexchange.com
   - +.lowes.com
   - +.lseg.com
+  - +.lyst.com
   - +.m3u.in
   - +.macpaw.com
   - +.macvendors.com
@@ -537,13 +584,17 @@ payload:
   - +.malwarebytes.org
   - +.manus.im
   - +.manybooks.net
+  - +.marvelsnap.com
   - +.mattermost.com
+  - +.max.com
   - +.maximintegrated.com
   - +.mbamupdates.com
   - +.mbed.com
   - +.mediaexpert.pl
   - +.mediamarkt.pl
+  - +.medicalnewstoday.com
   - +.meest-shop.com
+  - +.meetup.com
   - +.megazakaz.com
   - +.megogo.net
   - +.meraki.com
@@ -559,8 +610,10 @@ payload:
   - +.mikrocontroller.net
   - +.militarnyi.com
   - +.mint.com
+  - +.mintmobile.com
   - +.miromind.ai
   - +.mistral.ai
+  - +.mixcloud.com
   - +.mmst.eu
   - +.modivo.cloud
   - +.modivo.pl
@@ -572,8 +625,10 @@ payload:
   - +.monotypefonts.com
   - +.monster.ie
   - +.mouser.com
+  - +.mouser.fi
   - +.multisim.com
   - +.myfonts.com
+  - +.myheritage.com
   - +.myprepaidcenter.com
   - +.myrotvorets.center
   - +.n8n.cloud
@@ -583,13 +638,18 @@ payload:
   - +.nba.com
   - +.ndi.tv
   - +.neon.tech
+  - +.netacad.com
   - +.netapp.com
   - +.netscaler.com
   - +.neuesbad.de
   - +.newark.com
+  - +.nfl.com
   - +.ngrok.com
+  - +.ni.com
   - +.nic.ua
+  - +.nike.com
   - +.ninjaone.com
+  - +.nitropdf.com
   - +.nordvpn.com
   - +.norton.com
   - +.notion.so
@@ -599,12 +659,14 @@ payload:
   - +.nxp.com
   - +.oasis.app
   - +.oclc.org
+  - +.ocstore.com
   - +.octanorm.com
   - +.octanorm.expo.shop
   - +.octopart-clicks.com
   - +.octopart.com
   - +.octostatic.com
   - +.oculus.com
+  - +.omnetpp.org
   - +.omnissa.com
   - +.omv-extras.org
   - +.onfastspring.com
@@ -631,11 +693,13 @@ payload:
   - +.pcspecialist.co.uk
   - +.pdfexpert.com
   - +.pencil.dev
+  - +.penguin.com
   - +.penguinrandomhouse.com
   - +.pepephone.com
   - +.perforce.com
   - +.peter-tanner.com
   - +.pexels.com
+  - +.philiascans.org
   - +.philscomputerlab.com
   - +.phishtank.com
   - +.photonengine.com
@@ -644,18 +708,25 @@ payload:
   - +.pimeyes.com
   - +.pixabay.com
   - +.plugin-alliance.com
+  - +.plugshare.com
   - +.pluralsight.com
   - +.pny.com
+  - +.porsche.com
   - +.posthog.com
   - +.powertoolsuk.co.uk
   - +.prh.com
+  - +.primark.com
+  - +.primevideo.com
   - +.promods.net
+  - +.prowlarr.com
   - +.ptc.com
   - +.pump.fun
   - +.pxl.to
   - +.qaweb.dev
   - +.qcad.org
   - +.qobuz.com
+  - +.qodana.cloud
+  - +.qoder.com
   - +.qt.io
   - +.qualcomm.com
   - +.quicknode.com
@@ -670,11 +741,13 @@ payload:
   - +.recraft.ai
   - +.redis.com
   - +.redis.io
+  - +.redislabs.com
   - +.refinitiv.com
   - +.reims-vgpu.com
   - +.reka.ai
   - +.remove.bg
   - +.replicate.com
+  - +.research.net
   - +.resp.app
   - +.reve.art
   - +.reve.com
@@ -694,6 +767,7 @@ payload:
   - +.scribd.com
   - +.se.com
   - +.seagate.com
+  - +.seconddinnertech.com
   - +.securitytrails.com
   - +.seekvectorlogo.net
   - +.selinc.com
@@ -706,26 +780,38 @@ payload:
   - +.servarr.com
   - +.serverkast.com
   - +.setapp.com
+  - +.sharefile.com
+  - +.sharefile.io
   - +.shiksha.com
+  - +.shinyhardware.co.uk
   - +.shopee.co.id
   - +.shopee.tw
   - +.shouldianswer.net
   - +.showtime.com
   - +.siemens.com
+  - +.sigsauer.com
   - +.singlekey-id.com
+  - +.siteground.com
   - +.sketchup.com
+  - +.sky.com
   - +.skyshowtime.com
   - +.slideshare.net
+  - +.smartbear.co
   - +.smartbear.com
+  - +.smartdeploy.com
+  - +.snapgametech.com
+  - +.snapgene.com
   - +.snort.org
   - +.snyk.io
   - +.soapui.org
   - +.socradar.io
   - +.solarwinds.com
   - +.solidstatelogic.com
+  - +.sonara.ai
   - +.sonatype.com
   - +.sophos.com
   - +.sora.com
+  - +.spacelift.io
   - +.spiceworks.com
   - +.splunk.com
   - +.splunkcloud.com
@@ -739,23 +825,28 @@ payload:
   - +.stereophile.com
   - +.stockx.com
   - +.strava.com
+  - +.streamable.com
   - +.studychat.app
   - +.stuff.co.nz
   - +.summerana.com
   - +.supercell.com
   - +.superpharm.eu
   - +.superpharm.pl
+  - +.surveymonkey.com
   - +.swagger.io
   - +.syncfusion.com
   - +.synoforum.com
   - +.synopsys.com
   - +.sysdig.com
+  - +.syslog-ng.com
   - +.systemtek.co.uk
   - +.tableau.com
   - +.tailscale.com
+  - +.talosintelligence.com
   - +.target.com
   - +.te.com
   - +.teamviewer.com
+  - +.techbargains.com
   - +.technobezz.com
   - +.templatemonster.com
   - +.tenable.com
@@ -771,9 +862,11 @@ payload:
   - +.ti.com
   - +.tidal.com
   - +.timberland.com
+  - +.timberland.de
   - +.tmdb.org
   - +.together.ai
   - +.tommy.com
+  - +.transferwise.com
   - +.tria.ge
   - +.trionworlds.com
   - +.trueachievements.com
@@ -782,14 +875,17 @@ payload:
   - +.tsheets.com
   - +.tsmc.com
   - +.tvn24.pl
+  - +.typing.com
   - +.ubi.com
   - +.ubnt.com
+  - +.uizard.io
   - +.ultimaker.com
   - +.ultraedit.com
   - +.undress.cc
   - +.unscreen.com
   - +.unsplash.com
   - +.upv.es
+  - +.upwork.com
   - +.usa.canon.com
   - +.usher.ttvnw.net
   - +.vagrantcloud.com
@@ -802,16 +898,19 @@ payload:
   - +.vans.se
   - +.vectorworks.net
   - +.veeam.com
+  - +.verificationacademy.com
   - +.veritas.com
   - +.viperatech.com
   - +.vmware.com
   - +.volet.com
+  - +.volkswagen-classic-parts.com
   - +.vpnunlimited.com
   - +.vyos.io
   - +.wakanim.tv
   - +.walletconnect.com
   - +.walmart.com
   - +.watchguard.com
+  - +.watermarkremover.io
   - +.wbagora.com
   - +.wbgames.com
   - +.wdfiles.com
@@ -819,6 +918,7 @@ payload:
   - +.weather.com
   - +.web.archive.org
   - +.webex.com
+  - +.webnames.ca
   - +.webscraper.io
   - +.weebly.com
   - +.wellfound.com
@@ -834,6 +934,7 @@ payload:
   - +.wonderclub.com
   - +.wrs.com
   - +.wunderground.com
+  - +.x-minus.pro
   - +.xbox.com
   - +.xda-developers.com
   - +.xdaforums.com
@@ -848,6 +949,7 @@ payload:
   - +.yourdictionary.com
   - +.zapier-deployment.com
   - +.zapier.com
+  - +.zedge.net
   - +.zerossl.com
   - +.zetalliance.org
   - +.zf.com
