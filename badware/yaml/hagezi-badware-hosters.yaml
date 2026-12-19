@@ -378,6 +378,7 @@ payload:
   - +.cloud-ip.biz
   - +.cloud-ip.cc
   - +.cloudflare-ipfs.com
+  - +.cloudnaery.net
   - +.cloudns.asia
   - +.cloudns.be
   - +.cloudns.biz
@@ -732,6 +733,7 @@ payload:
   - +.int.ps
   - +.internetsite.eu
   - +.intoupload.net
+  - +.inube.com
   - +.invoicenotices.com
   - +.inx.lv
   - +.ipfs.best-practice.se
@@ -1142,6 +1144,7 @@ payload:
   - +.surl.lt
   - +.sv.gp
   - +.sviluppo.host
+  - +.sweb.cz
   - +.swtest.ru
   - +.sxx.in
   - +.sylu.net
@@ -1166,7 +1169,6 @@ payload:
   - +.th.gp
   - +.thamboli.co.za
   - +.thd.cc
-  - +.the-finance-world.com
   - +.thoughtlanes.net
   - +.tiiny.host
   - +.tiiny.io
