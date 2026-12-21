@@ -19,6 +19,7 @@ payload:
   - +.anthemgame.com
   - +.anthemthegame.com
   - +.apexlegends.com
+  - +.arcane.com
   - +.arcraiders.com
   - +.arma3.com
   - +.armaplatform.com
@@ -27,6 +28,7 @@ payload:
   - +.artstorm.com
   - +.awayoutgame.com
   - +.ayudanintendo.com
+  - +.bandletale.com
   - +.battle.net
   - +.battlebreakers.com
   - +.battlefield.com
@@ -89,6 +91,7 @@ payload:
   - +.client-update.queniuqe.com
   - +.cncrivals.com
   - +.commandandconquer.com
+  - +.competetft.com
   - +.conquerwithcharacter.com
   - +.convrgencegame.com
   - +.crashbandicoot.com
@@ -172,6 +175,7 @@ payload:
   - +.electronicarts.fr
   - +.embark-studios.com
   - +.embark.games
+  - +.emea-competitiveops.com
   - +.enlisted.net
   - +.epicgames.com
   - +.epicgames.dev
@@ -240,6 +244,7 @@ payload:
   - +.haydaygame.com
   - +.heroesofdragonage.com
   - +.heroesofthestorm.com
+  - +.hextechmayhem.com
   - +.highmoonstudios.com
   - +.historyofdota.com
   - +.historyofdota.net
@@ -456,6 +461,8 @@ payload:
   - +.playnintendo.com
   - +.playoverwatch.com
   - +.playparagon.com
+  - +.playriftbound.com
+  - +.playruneterra.com
   - +.playstation
   - +.playstation.com
   - +.playstation.net
@@ -514,25 +521,33 @@ payload:
   - +.rbxinfra.net
   - +.rbxlabs.com
   - +.rbxtrk.com
+  - +.rdatasrv.net
   - +.reachthefinals.com
   - +.realityscan.com
   - +.renovacionxboxlive.com
   - +.resella.jp
   - +.resellablue.com
+  - +.rgmerch.io
   - +.rgpub.io
   - +.riot-games.com
+  - +.riot-store.co.kr
   - +.riot.com
   - +.riot.net
+  - +.riotcdn.com
   - +.riotcdn.net
+  - +.riotesports.com
+  - +.riotesportsdata.com
   - +.riotforgegames.com
   - +.riotgames.co.kr
   - +.riotgames.com
   - +.riotgames.info
+  - +.riotgames.io
   - +.riotgames.jp
   - +.riotgames.net
   - +.riotgames.tv
   - +.riotpin.com
   - +.riotpoints.com
+  - +.riotsports.com
   - +.ro-blox.com
   - +.roadblocks.com
   - +.roblocks.com
@@ -594,6 +609,7 @@ payload:
   - +.snkesports.com
   - +.snkplaymore.info
   - +.solidstate.com
+  - +.songofnunu.com
   - +.sonyentertainmentnetwork.com
   - +.spearhead.kr
   - +.speedhunters.com
@@ -671,10 +687,13 @@ payload:
   - +.swtor.net
   - +.take2games.com
   - +.tarkov.com
+  - +.teamfighttactics.com
   - +.teamneedforspeed.com
   - +.tellmewhygame.com
+  - +.tellstones.com
   - +.thedreadwolfrises.com
   - +.thelegendarystarfy.com
+  - +.themageseeker.com
   - +.thesims.com
   - +.thesims3.com
   - +.thesims4.com
@@ -706,6 +725,7 @@ payload:
   - +.uo.com
   - +.uoherald.com
   - +.uplay.com
+  - +.valorantesports.com
   - +.valve.net
   - +.valvesoftware.com
   - +.vigorgame.com
@@ -732,6 +752,7 @@ payload:
   - +.wiisportsresort.com
   - +.wiiugamepad.com
   - +.wiivc.net
+  - +.wildriftesports.com
   - +.wmsjsteam.com
   - +.worldflipper.akamaized.net
   - +.worldflipper.jp
@@ -830,6 +851,7 @@ payload:
   - prd-priconne-redive.akamaized.net
   - prodforza.blob.core.windows.net
   - pubg1.battleye.com
+  - riotgamespatcher-a.akamaihd.net
   - roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
   - roblox-poc.global.ssl.fastly.net
   - robloxcorp.s.llnwi.net
