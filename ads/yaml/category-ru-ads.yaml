@@ -6,7 +6,6 @@ payload:
   - +.admetrica.ru
   - +.adriver.ru
   - +.ads.sber.ru
-  - +.ads.sber.ru
   - +.ads.viqeo.tv
   - +.ads.yandex
   - +.ads.yandex.ru
@@ -24,7 +23,6 @@ payload:
   - +.apptracer.ru
   - +.bs.yandex.ru
   - +.clck.yandex.ru
-  - +.clickstream.sberbank.ru
   - +.clickstream.sberbank.ru
   - +.counter.yandex.ru
   - +.cxhub.ru
@@ -179,7 +177,6 @@ payload:
   - target.vk.com
   - top-staging.mail.ru
   - tracing-http.megamarket.tech
-  - visor.sberbank.ru
   - visor.sberbank.ru
   - web-analytics.wildberries.ru
   - whiteline.mail.ru

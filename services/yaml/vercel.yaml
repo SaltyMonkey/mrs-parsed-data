@@ -11,6 +11,7 @@ payload:
   - +.turborepo.org
   - +.v0.app
   - +.v0.com
+  - +.vercel-analytics.com
   - +.vercel-dns.com
   - +.vercel-insights.com
   - +.vercel-status.com
@@ -20,6 +21,7 @@ payload:
   - +.vercel.com
   - +.vercel.dev
   - +.vercel.events
+  - +.vercel.link
   - +.vercel.live
   - +.vercel.pub
   - +.vercel.sh

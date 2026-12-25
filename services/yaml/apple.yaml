@@ -30,19 +30,16 @@ payload:
   - +.2beatsdre.com
   - +.2buybeatsbydre.com
   - +.2drdrebeats.com
-  - +.40shopping.com
   - +.4beatsbydre.com
   - +.5beatsbydre.com
   - +.5lml.com
   - +.a0pple.net
   - +.aaagradeheadphones.com
-  - +.aanaan.com
   - +.aapl.tw
   - +.aaplimg.com
   - +.abcheadphones.com
   - +.abeatsbydrdre.com
-  - +.aeasyshop.com
-  - +.airmay.com
+  - +.advertising.apple.com
   - +.airport.brussels
   - +.airport.com
   - +.airport.eu
@@ -50,13 +47,10 @@ payload:
   - +.airtunes.com
   - +.airtunes.info
   - +.airtunes.net
-  - +.ajtalk.com
-  - +.akadns.net
   - +.albeats.com
   - +.alchemysynth.com
-  - +.annstores.net
-  - +.aokwholesale.net
   - +.ap0le.com
+  - +.api-adservices.apple.com
   - +.aple.com
   - +.aplestore.com
   - +.aplleipods.com
@@ -68,7 +62,7 @@ payload:
   - +.appl.com
   - +.appl4e.com
   - +.appla.com
-  - +.appldnld.apple.com.edgesuite.net
+  - +.apple
   - +.apple-appstore.cn
   - +.apple-cloudkit.com
   - +.apple-darwin.com
@@ -97,6 +91,8 @@ payload:
   - +.apple-store.cn
   - +.apple-store.net
   - +.apple-store.wang
+  - +.apple-studies.com
+  - +.apple-support.akadns.net
   - +.apple-usa.net
   - +.apple-watch.com.ru
   - +.apple.ae
@@ -120,21 +116,20 @@ payload:
   - +.apple.co.uk
   - +.apple.com
   - +.apple.com.af
+  - +.apple.com.akadns.net
   - +.apple.com.au
   - +.apple.com.bo
   - +.apple.com.br
-  - +.apple.com.cdn20.com
   - +.apple.com.cn
   - +.apple.com.co
   - +.apple.com.de
   - +.apple.com.do
+  - +.apple.com.edgekey.net
   - +.apple.com.gr
   - +.apple.com.gy
   - +.apple.com.jm
   - +.apple.com.lk
   - +.apple.com.mg
-  - +.apple.com.mwcloudcdn.com
-  - +.apple.com.mwcname.com
   - +.apple.com.mx
   - +.apple.com.my
   - +.apple.com.pa
@@ -383,7 +378,6 @@ payload:
   - +.appletv.wang
   - +.appletv4.cn
   - +.appletv4.com.cn
-  - +.appletvapp.apple
   - +.applewallet.com
   - +.applewallet.tv
   - +.applewatch.hk
@@ -403,7 +397,6 @@ payload:
   - +.appmediagroup.com
   - +.appsto.re
   - +.appstore.co.id
-  - +.appstore.com
   - +.appstore.hk
   - +.appstore.my
   - +.appstore.ph
@@ -421,10 +414,7 @@ payload:
   - +.auricularesbeatsbaratosshop.com
   - +.auricularesbeatsmarkt.com
   - +.ausbeatsbydrdre.com
-  - +.bag-glasses1.com
-  - +.bandgirlz.com
-  - +.baxsound.com
-  - +.bbestmall.com
+  - +.axm-usercontent-apple.com
   - +.beatbd.com
   - +.beatbydre2013.com
   - +.beatbydreheadphonesonsale.com
@@ -691,25 +681,14 @@ payload:
   - +.beatswirelesscheap.com
   - +.beatswirelesscuffie.com
   - +.beddit.tv
-  - +.begin-trade.com
   - +.bestbeats4u.com
   - +.bestiphonestuff.com
   - +.bestshoesale2014.net
-  - +.biitii.com
   - +.blackfridaydrebeatsnew.com
   - +.blackfridaydrebeatsshop.com
-  - +.bloommicroventures.com
-  - +.bookonsky.net
-  - +.bossae.com
   - +.braeburncapital.com
-  - +.brandeasygo.com
-  - +.brandelectronic.com
-  - +.brandproducts1688.com
-  - +.brands098.com
   - +.burstly.net
   - +.burstlyrewards.com
-  - +.businesswebwise.com
-  - +.buy-from-shanghai.com
   - +.buyaapl.com
   - +.buyaapl.net
   - +.buyaple.com
@@ -722,14 +701,13 @@ payload:
   - +.buydrdrebeatbox.com
   - +.buyminibeatbox.com
   - +.buyonlineheadphones.com
-  - +.buyshoponly.com
-  - +.buzzardflapper.com
   - +.bybeatsdre.com
   - +.bydrebeats.com
   - +.calendarserver.org
   - +.camelphat.com
   - +.camelspaceeffect.com
   - +.canada-beatsbydre.com
+  - +.captive.apple.com
   - +.carbon.com
   - +.carekit.org
   - +.casque-fr.com
@@ -747,8 +725,8 @@ payload:
   - +.casquemonsterbeatsbydre2013.com
   - +.casquesbeatsaudio.com
   - +.catalina.hk
-  - +.cdn-apple-mapkit.com
   - +.cdn-apple.com
+  - +.cdn-apple.com.akadns.net
   - +.cheap-beats-by-dre.net
   - +.cheap-beatsbydre.com
   - +.cheapbagshoes.com
@@ -789,8 +767,6 @@ payload:
   - +.cheapestbeatsdrdre.com
   - +.cheapheadphonesland.com
   - +.cheapheadphonessale.com
-  - +.cheapheadsetmall.com
-  - +.cheapheadsetshop.com
   - +.cheapmonsterbeatsbydrdre.com
   - +.cheapmonsterbeatsheadsets.com
   - +.cheapmonsterbeatssale.com
@@ -798,23 +774,13 @@ payload:
   - +.cheapmonstersbeatsonsale.com
   - +.cheapnewbeatsbydre.com
   - +.cheapsalemonster.com
-  - +.cheapshoesvip.com
-  - +.cheapwireless04.com
   - +.cheapwirelessbeats.com
-  - +.cheerwholesale.us
-  - +.chihair-straightener.com
-  - +.chinaclothesstore.com
   - +.chomp.com
-  - +.ciattackers.com
-  - +.cmhalq.com
-  - +.cnshopin.com
   - +.cooliphonecasesstore.com
   - +.coolmonster.net
   - +.coreml.net
+  - +.courier-push-apple.com.akadns.net
   - +.cozydrdrebeats.com
-  - +.cqcorea.com
-  - +.crashlytics.com
-  - +.cuffiesaldi.com
   - +.cups.org
   - +.custom-iphonecase.com
   - +.custombeatsbydrebuy.com
@@ -827,7 +793,6 @@ payload:
   - +.customizedbeatsbydre.com
   - +.customizedbeatsdre.com
   - +.cybermondaybeats4sale.com
-  - +.danemarket.com
   - +.danmarkbeatsbydrdre.com
   - +.darwinsource.com
   - +.darwinsource.org
@@ -841,15 +806,12 @@ payload:
   - +.desktopmovie.org
   - +.desktopmovies.net
   - +.desktopmovies.org
-  - +.detaliczny.com
   - +.developer-advisor.com
   - +.device-manager.us
-  - +.digicert.com
   - +.digitalhub.com
   - +.discountbeatsbydre-us.com
   - +.discountbeatsstore.com
   - +.discussionsapple.com
-  - +.dispatcher.is.autonavi.com
   - +.dkbeatsbydre.com
   - +.dl-iphone.com
   - +.dot-mac.de
@@ -906,17 +868,14 @@ payload:
   - +.dremonsterbeatsoutlets.com
   - +.dreprobeats.com
   - +.dreprofy.com
-  - +.dtsell.com
   - +.dvdstudiopro.biz
   - +.dvdstudiopro.com
   - +.dvdstudiopro.info
   - +.dvdstudiopro.net
   - +.dvdstudiopro.org
   - +.dvdstudiopro.us
-  - +.earphonescheapest.com
   - +.earpod.net
   - +.ebookforipad.com
-  - +.ebuyheadphones.com
   - +.ecgapp.com.cn
   - +.ecgapp.net
   - +.edu-research.org
@@ -924,7 +883,6 @@ payload:
   - +.emac.in
   - +.emagic.de
   - +.esbeatsbydrebuy.com
-  - +.etheadphones.com
   - +.euroipad.com
   - +.eworld.com
   - +.faceid99.com
@@ -932,7 +890,6 @@ payload:
   - +.faceidglobal.com
   - +.faceshift.cn
   - +.facetime.net
-  - +.famosascalvas.com
   - +.finalcutpro.com
   - +.find-apple.com
   - +.findmybeats.com
@@ -943,48 +900,31 @@ payload:
   - +.fr-beatsbydrestore.com
   - +.francecasquebeatssolde.com
   - +.frcasquesbeats.com
-  - +.free-aa.com
-  - +.free-sns.com
-  - +.frishoes.com
   - +.fundaiphone5s.com
   - +.gamebeforethegame.com
   - +.geoport.com
   - +.getdrebeatssale.com
-  - +.gmnetworks.net
   - +.gobeatsye.com
   - +.gobuyonlinestore.net
-  - +.goodsdunk.net
-  - +.gsp4-cn.ls.apple.com.edgekey.net
-  - +.headphonepubs.com
-  - +.headphones-cool.com
   - +.headphones-dre.com
   - +.headphones-outlet-online.com
   - +.headphonesbeatsaudio.com
   - +.headphonesbeatsbydre.com
   - +.headphoneses.com
-  - +.headphoneshome.com
-  - +.headphoneshotsales.com
-  - +.headphonesol.com
   - +.headphonesretailer.com
-  - +.headphonessupply.com
-  - +.headphonezip.com
-  - +.headset987.com
   - +.hebiphone.com
   - +.hellokittybeats.com
   - +.hf-iphone.com
   - +.highbolt.net
   - +.highdefinitionbeatsbydre.com
-  - +.hipaa6020.com
-  - +.hipzoom.net
   - +.homepod.cn
-  - +.honawalaan.com
   - +.hopstop.tv
   - +.hotbeatsonsale.com
   - +.hotmonsterbeats.com
-  - +.hottestheadphonesonline.com
-  - +.hrsaz.com
   - +.i-book.com
   - +.i-book.net
+  - +.iad.apple.com
+  - +.iadsdk.apple.com
   - +.ibeats-uk.com
   - +.ibeatsbydre.cc
   - +.ibeatsbydre.com
@@ -1002,7 +942,9 @@ payload:
   - +.icloud-sandbox.com
   - +.icloud.ch
   - +.icloud.com
+  - +.icloud.com.akadns.net
   - +.icloud.com.cn
+  - +.icloud.com.edgekey.net
   - +.icloud.de
   - +.icloud.ee
   - +.icloud.fi
@@ -1040,13 +982,11 @@ payload:
   - +.icloudsetup.com
   - +.ids-apple.com
   - +.idvd.eu
-  - +.igoshopping.net
   - +.ikids.com
   - +.ilecture.co.nz
   - +.ilife.eu
   - +.ilife.gr
   - +.ilife.wang
-  - +.illianacomputerrecycling.com
   - +.imac-apple.com
   - +.imac-applecomputer.com
   - +.imac.co
@@ -1064,7 +1004,6 @@ payload:
   - +.imovie.eu
   - +.imoviegallery.com
   - +.imoviestage.com
-  - +.incentivetravelgifts.com
   - +.indiaipad.com
   - +.insidear.cn
   - +.insidemacintosh.com
@@ -1122,7 +1061,6 @@ payload:
   - +.iphone5casescovers.com
   - +.iphone5s5case.com
   - +.iphoneacessorios.com.br
-  - +.iphonecase2013.com
   - +.iphonecase5.com
   - +.iphonecases100.com
   - +.iphonecases5.com
@@ -1182,19 +1120,18 @@ payload:
   - +.ipodtouch.com
   - +.ipple.com
   - +.ischool.com
-  - +.islamiccenterofnewlondon.com
   - +.italiabeatsbydrdre.com
   - +.itools.info
   - +.itun.es
   - +.itunbes.com
   - +.ituneas.com
   - +.itunes-apple.cn
+  - +.itunes-apple.com.akadns.net
   - +.itunes-radio.net
   - +.itunes.ca
   - +.itunes.co
   - +.itunes.co.th
   - +.itunes.com
-  - +.itunes.com.edgekey.net
   - +.itunes.hk
   - +.itunes.mx
   - +.itunes.org
@@ -1225,22 +1162,16 @@ payload:
   - +.jetfuelapp.com
   - +.jetfuelapps.com
   - +.jkbeats.com
-  - +.kickshatchannel.com
   - +.kobbeatssbydredk.com
-  - +.kopfhorergunstigshop.com
   - +.latticedata.com
   - +.launchpad.wang
-  - +.leecountytimes.com
-  - +.lexuemei.com
   - +.livephotos.cn
   - +.livephotos.com.cn
   - +.livephotos.tv
   - +.lojaiphone.com.br
   - +.lovebeatsdr.com
   - +.lovemarca.com
-  - +.ls.apple.com.edgesuite.net
-  - +.luckyissue.com
-  - +.lyzsxx.com
+  - +.ls-apple.com.akadns.net
   - +.mac-mini.com
   - +.mac.com
   - +.mac.com.au
@@ -1290,12 +1221,8 @@ payload:
   - +.macruby.net
   - +.macruby.org
   - +.mairbeats.com
-  - +.makeeu.com
-  - +.mallheadphone.com
   - +.mbeats-tech.com
-  - +.mbheadphone.com
   - +.me.com
-  - +.micstl.com
   - +.mmonsterheadphones.net
   - +.mobileme.dk
   - +.monbeats2013.com
@@ -1356,11 +1283,9 @@ payload:
   - +.monsterdrebeats-usa.com
   - +.monsterdrebeats-usa.net
   - +.monsterheadphone.net
-  - +.monsterproduct.net
   - +.monstersbeatbydres.com
   - +.monstersdebea.com
   - +.monstershopcheapbeats.net
-  - +.moreheadphones.com
   - +.mr-apple.com.tw
   - +.ms4dre.com
   - +.musickit.net
@@ -1374,45 +1299,30 @@ payload:
   - +.mylcloud.net
   - +.mzstatic.com
   - +.namemybeats.com
-  - +.neborder.com
   - +.negozimonsterbeats.com
   - +.negoziomonsterbeats.com
   - +.newbeatsblackfriday.com
-  - +.newbemany.com
   - +.newdrediscount.com
   - +.newestbeatsbydre.com
-  - +.newlysprung.net
   - +.newmonst1erbeatsto1re.com
   - +.newmonsterbeatsheadphones.com
-  - +.newschristmasshopping.com
   - +.newton.com
   - +.next.com
-  - +.nflhotsalejerseys.com
-  - +.nicesshop.net
-  - +.offerairjordanlebron.com
   - +.officialbeatsbydreshop.com
   - +.officialbeatsbydrestore.com
   - +.officialdrdre.com
   - +.officialheadphone.com
   - +.offrezdesipods.com
-  - +.ogameblog.com
   - +.onbeatsbydresale.com
   - +.onlineapplestore.com
   - +.onlinemonsterbeatsonsale.com
   - +.onlyiphone5case.com
   - +.onsalekey.com
-  - +.onsaletrend.com
-  - +.organicfruitapps.com
+  - +.origin-apple.com.akadns.net
   - +.outletbeatsshop.com
   - +.overapple.com
   - +.pascherbeatsmonster.com
-  - +.paulsimon-music.com
-  - +.perfectkickz.net
-  - +.personeelsland.com
-  - +.picknicekicks.net
-  - +.pickshoesclothes.com
   - +.pillbeatsblackfridaysale.com
-  - +.pocketbiketrader.com
   - +.powerbeats2wireless.com
   - +.powerbeatsbydrdre.com
   - +.powerbeatsbydre.com
@@ -1420,6 +1330,7 @@ payload:
   - +.promonsterbeatsbydre.com
   - +.prostudiobeatscybersale.com
   - +.pullstring.net
+  - +.push-apple.com.akadns.net
   - +.quatrowireless.com
   - +.quicktime.cc
   - +.quicktime.com
@@ -1428,10 +1339,6 @@ payload:
   - +.quicktime.net
   - +.quicktime.tv
   - +.qwapi.com
-  - +.rbsgr.com
-  - +.reform-apple.com
-  - +.repsneakermall.com
-  - +.repswing.com
   - +.researchandcare.org
   - +.researchkit.cn
   - +.researchkit.com.cn
@@ -1439,57 +1346,34 @@ payload:
   - +.researchkit.net
   - +.researchkit.org
   - +.researchkit.tv
-  - +.safebrowsing.apple
   - +.salebeatslasteststyle4you.com
   - +.saleblackfridaydrebeats.com
-  - +.salecheaphandbags.com
-  - +.samebags.com
-  - +.sanvaras.com
-  - +.scnshop.cc
   - +.services-apple.net
   - +.servicetalk.io
   - +.shazam.com
-  - +.shoers.com
-  - +.shoestop2.com
   - +.shop-headphones.net
   - +.shopbeatsdre.com
   - +.shopbydre.com
   - +.shopcustomizedbeats.com
   - +.shopdrebeats.com
   - +.shopmonsterbeats.com
-  - +.shopping-days.net
-  - +.shoppinguheadphones.com
   - +.simplyipod.com
   - +.siri.com
-  - +.sneaker666.com
-  - +.sneakerpage.net
-  - +.sneakerskick.com
   - +.solostudioksale.com
-  - +.soso7778.com
-  - +.specialtyheadphones.com
   - +.spektral.cc
-  - +.spiritclubs.com
-  - +.store.apple.com.edgekey.net
   - +.straightouttasomewhere.com
   - +.studiobeatsbydrdre.com
-  - +.sulwerphoto.com
-  - +.sunglassessale2014.com
-  - +.superearsenjoy.com
-  - +.supplybestjerseys.com
   - +.sustainthesound.com
   - +.sverigebeatsbydrdre.com
   - +.swift.org
   - +.swiftui.cn
   - +.swiftui.com.cn
   - +.szcheapmonsterheadphones.com
-  - +.szwinnertechnology.com
-  - +.takegoto.com
   - +.texture.com
   - +.the-monster-beats.com
   - +.thebeatsbydre.com
   - +.thebeatsbydre.net
   - +.thebeatsheadphonesale.com
-  - +.theuab.net
   - +.thinkdifferent.us
   - +.topbeatsbydrdreoutlet.com
   - +.topbeatsdealer.com
@@ -1497,22 +1381,14 @@ payload:
   - +.touchid.tv
   - +.touchid.wang
   - +.tracking-location.com
-  - +.tradevip1.com
   - +.truedepth3d.com
   - +.tryrating.com
-  - +.tteshop.com
   - +.tvappstore.net
   - +.ubnw.net
   - +.ukipad.com
-  - +.unstyle.us
   - +.usa-beatsbydreheadphonesonsale.net
-  - +.v-has.com
-  - +.vertexsmb.com
   - +.vip-beats.com
   - +.vipbeatsbydre.com
-  - +.vipheadphones.com
-  - +.vipshoes2.com
-  - +.wasdj.com
   - +.webkit.org
   - +.webkitgtk.org
   - +.webobjects.co.uk
@@ -1520,16 +1396,10 @@ payload:
   - +.webobjects.de
   - +.webobjects.eu
   - +.webobjects.net
-  - +.wholesale-exporter1.com
-  - +.wholesalediscountpurses.com
-  - +.wholesalefine.com
-  - +.wholesaleonlinemart.com
-  - +.worldcoinpay.com
   - +.wpewebkit.org
   - +.wuxiapple.com
   - +.wwapple.net
   - +.www-sms-apple.com
-  - +.www.apple.com.edgekey.net
   - +.wwwapple.com
   - +.wwwapple.net
   - +.wwwapplemusic.com
@@ -1549,12 +1419,251 @@ payload:
   - +.xn--ohq11k7pl25iyo8a.cn
   - +.xn--ruq8a011kt6y.xn--hxt814e
   - +.yourmonsterbeats.com
-  - apple-events.akamaized.net
+  - a1.mzstatic.com
+  - a2.mzstatic.com
+  - a3.mzstatic.com
+  - a4.mzstatic.com
+  - a5.mzstatic.com
+  - adcdownload.apple.com
+  - adcdownload.apple.com.akadns.net
+  - amp-api-edge-lb-cn.itunes-apple.com.akadns.net
+  - amp-api-edge-lb.itunes-apple.com.akadns.net
+  - amp-api-edge.apps.apple.com
+  - amp-api-edge.media.apple.com
+  - amp-api-edge.music.apple.com
+  - amp-api-search-edge.apps.apple.com
+  - amp-api-updates.apps.apple.com
+  - amp-api.apps.apple.com
+  - amp-api.media.apple.com
+  - amp-api.music.apple.com
+  - amp-api.podcasts.apple.com
+  - aod-ssl.itunes.apple.com
+  - aod.itunes.apple.com
+  - api-edge.apps.apple.com
+  - app-site-association.cdn-apple.com
+  - appldnld.apple.com
+  - appldnld.g.aaplimg.com
+  - appleid.cdn-apple.com
   - appleworldwidedeveloper.hb-api.omtrdc.net
   - appleworldwidedeveloper.sc.omtrdc.net
+  - apps.mzstatic.com
+  - apptrailers.itunes.apple.com
+  - bag-cdn.itunes-apple.com.akadns.net
+  - bag.itunes.apple.com
   - beatselectronicsllc.tt.omtrdc.net
-  - e16991.b.akamaiedge.net
-  - edge.apple
-  - icons.axm-usercontent-apple.com
-  - lookup-api.apple.com.edgekey.net
+  - bookkeeper.itunes.apple.com
+  - cdn-cn.apple-mapkit.com
+  - cdn-cn1.apple-mapkit.com
+  - cdn-cn2.apple-mapkit.com
+  - cdn-cn3.apple-mapkit.com
+  - cdn-cn4.apple-mapkit.com
+  - cdn.apple-mapkit.com
+  - cdn1.apple-mapkit.com
+  - cdn2.apple-mapkit.com
+  - cdn3.apple-mapkit.com
+  - cdn4.apple-mapkit.com
+  - cds-cdn.v.aaplimg.com
+  - cds.apple.com
+  - cds.apple.com.akadns.net
+  - cdsassets.apple.com
+  - certs-lb.apple.com.akadns.net
+  - certs.apple.com
+  - cl1-cdn.origin-apple.com.akadns.net
+  - cl1.apple.com
+  - cl2-cdn.origin-apple.com.akadns.net
+  - cl2-cn.apple.com
+  - cl2.apple.com
+  - cl2.apple.com.edgekey.net.globalredir.akadns.net
+  - cl3-cdn.origin-apple.com.akadns.net
+  - cl3.apple.com
+  - cl4-cdn.origin-apple.com.akadns.net
+  - cl4-cn.apple.com
+  - cl4.apple.com
+  - cl5-cdn.origin-apple.com.akadns.net
+  - cl5.apple.com
+  - client-api.itunes.apple.com
+  - clientflow.apple.com
+  - clientflow.apple.com.akadns.net
+  - cma.itunes.apple.com
+  - cn-smp-paymentservices.apple.com
+  - communities.apple.com
+  - configuration.apple.com
+  - configuration.apple.com.akadns.net
+  - configuration.ls.apple.com
+  - crl-lb.apple.com.akadns.net
+  - crl.apple.com
+  - cstat.apple.com
+  - cstat.cdn-apple.com
+  - dd-cdn.origin-apple.com.akadns.net
+  - dejavu.apple.com
+  - devimages-cdn.apple.com
+  - devstreaming-cdn.apple.com
+  - discussionschinese.apple.com
+  - download.developer.apple.com
+  - downloaddispatch.itunes.apple.com
+  - entitlements-edge.itunes.apple.com
+  - experiments.apple.com
+  - fides-pol.apple.com
+  - fpinit.itunes.apple.com
+  - gs-loc-cn.apple.com
+  - gs-loc.apple.com
+  - gsp10-ssl-cn.ls.apple.com
+  - gsp11-cn.ls.apple.com
+  - gsp12-cn.ls.apple.com
+  - gsp13-cn.ls.apple.com
+  - gsp4-cn.ls.apple.com
+  - gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net
+  - gsp5-cn.ls.apple.com
+  - gsp85-cn-ssl.ls.apple.com
+  - gspe11-2-cn-ssl.ls.apple.com
+  - gspe12-cn-ssl.ls.apple.com
+  - gspe19-2-cn-ssl.ls-apple.com.akadns.net
+  - gspe19-2-cn-ssl.ls.apple.com
+  - gspe19-cn-ssl.ls.apple.com
+  - gspe19-cn.ls-apple.com.akadns.net
+  - gspe19-cn.ls.apple.com
+  - gspe21-ssl.ls.apple.com
+  - gspe35-ssl.ls.apple.com
+  - gspe79-cn-ssl.ls.apple.com
+  - gspe85-cn-ssl.ls.apple.com
+  - guzzoni-apple-com.v.aaplimg.com
+  - guzzoni.apple.com
+  - guzzoni.smoot.apple.com
+  - images.apple.com.edgekey.net.globalredir.akadns.net
+  - inappcheck-cn.itunes-apple.com.akadns.net
+  - inappcheck-lb.itunes-apple.com.akadns.net
+  - inappcheck.itunes.apple.com
+  - init-kt.apple.com
+  - init-p01md-lb.push-apple.com.akadns.net
+  - init-p01md.apple.com
+  - init-p01st-lb.push-apple.com.akadns.net
+  - init-p01st.push.apple.com
+  - init-s01st-lb.push-apple.com.akadns.net
+  - init-s01st.push.apple.com
+  - init.ess.apple.com
+  - init.gc-lb.apple.com.akadns.net
+  - init.gc.apple.com
+  - init.itunes.apple.com
+  - iosapps.itunes.apple.com
+  - iosapps.itunes.g.aaplimg.com
+  - ipcdn.apple.com
+  - iphone-ld.apple.com
+  - iphone-ld.origin-apple.com.akadns.net
+  - is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net
+  - is1-ssl.mzstatic.com
+  - is1.mzstatic.com
+  - is2-ssl.mzstatic.com
+  - is2.mzstatic.com
+  - is3-ssl.mzstatic.com
+  - is3.mzstatic.com
+  - is4-ssl.mzstatic.com
+  - is4.mzstatic.com
+  - is5-ssl.mzstatic.com
+  - is5.mzstatic.com
+  - itunes-apple.com.akadns.net
+  - itunes.apple.com
+  - itunesconnect.apple.com
+  - js-cdn.music.apple.com
+  - km.support.apple.com
+  - maps.apple.com
+  - mensura.cdn-apple.com
+  - mesu-cdn.apple.com.akadns.net
+  - mesu-china.apple.com.akadns.net
+  - mesu.apple.com
+  - misc-assets.itunes.apple.com
+  - ml.cdn-apple.com
+  - music.apple.com
+  - musicstatus.itunes.apple.com
+  - musicstatus.music.apple.com
+  - mvod.itunes.apple.com
+  - myapp.itunes.apple.com
+  - mzstorekit.itunes.apple.com
+  - notary-submissions-prod.s3-accelerate.amazonaws.com
+  - notary-submissions-prod.s3.us-west-2.amazonaws.com
+  - np-edge.itunes.apple.com
+  - ocsp.apple.com
+  - ocsp2.apple.com
+  - oscdn.apple.com
+  - oscdn.origin-apple.com.akadns.net
+  - osxapps.itunes.apple.com
+  - osxapps.itunes.g.aaplimg.com
   - p-events-delivery.akamaized.net
+  - pancake.apple.com
+  - pba0.apple.com
+  - pd-nk.itunes.apple.com
+  - pd.itunes.apple.com
+  - play-edge.itunes.apple.com
+  - play.itunes.apple.com
+  - play.music.apple.com
+  - podcasts.apple.com
+  - podcasts.itunes.apple.com
+  - probe.siri.apple.com
+  - prod-support.apple-support.akadns.net
+  - publicassets.cdn-apple.com
+  - radio.itunes.apple.com
+  - s.mzstatic.com
+  - s1.mzstatic.com
+  - s2.mzstatic.com
+  - s3.mzstatic.com
+  - s4.mzstatic.com
+  - s5.mzstatic.com
+  - sandbox.itunes.apple.com
+  - se-edge.itunes.apple.com
+  - se2.itunes.apple.com
+  - search.itunes.apple.com
+  - seed-sequoia.siri.apple.com
+  - seed-swallow.siri.apple.com
+  - seed.siri.apple.com
+  - sequoia.apple.com
+  - sf-api-token-service.itunes.apple.com
+  - sh-pod1-smp-device.apple.com
+  - sh-pod2-smp-device.apple.com
+  - sh-pod3-smp-device.apple.com
+  - shazam-insights.cdn-apple.com
+  - smp-device-content.apple.com
+  - sp.itunes.apple.com
+  - speedysub.music.apple.com
+  - static.gc.apple.com
+  - stocks-sparkline-lb.apple.com.akadns.net
+  - stocks-sparkline.apple.com
+  - store.apple.com
+  - store.apple.com.edgekey.net
+  - store.apple.com.edgekey.net.globalredir.akadns.net
+  - store.storeimages.apple.com.akadns.net
+  - store.storeimages.cdn-apple.com
+  - streamingaudio.itunes.apple.com
+  - su.itunes.apple.com
+  - support-china.apple-support.akadns.net
+  - support.apple.com
+  - swallow-apple-com.v.aaplimg.com
+  - swallow.apple.com
+  - swcatalog-cdn.apple.com.akadns.net
+  - swcatalog.apple.com
+  - swcdn.apple.com
+  - swcdn.g.aaplimg.com
+  - swdist.apple.com
+  - swdist.apple.com.akadns.net
+  - swscan-cdn.apple.com.akadns.net
+  - swscan.apple.com
+  - sylvan.apple.com
+  - sync.itunes.apple.com
+  - tf-feedback.itunes.apple.com
+  - tj-pod1-smp-device.apple.com
+  - tj-pod2-smp-device.apple.com
+  - tj-pod3-smp-device.apple.com
+  - universal-activity-service.itunes.apple.com
+  - updates-http.cdn-apple.com
+  - updates-http.cdn-apple.com.akadns.net
+  - updates.cdn-apple.com
+  - upp.itunes.apple.com
+  - valid.apple.com
+  - valid.origin-apple.com.akadns.net
+  - weather-data.apple.com
+  - weather-data.apple.com.akadns.net
+  - weather-map.apple.com
+  - weather-map2.apple.com
+  - weatherkit.apple.com
+  - www.apple.com
+  - www.apple.com.edgekey.net.globalredir.akadns.net
+  - www.support.apple.com
+  - xp.apple.com

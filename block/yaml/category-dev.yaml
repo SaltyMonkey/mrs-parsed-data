@@ -562,6 +562,7 @@ payload:
   - +.vagrantcloud.com
   - +.vagrantup.com
   - +.vaultproject.io
+  - +.vercel-analytics.com
   - +.vercel-dns.com
   - +.vercel-insights.com
   - +.vercel-status.com
@@ -571,6 +572,7 @@ payload:
   - +.vercel.com
   - +.vercel.dev
   - +.vercel.events
+  - +.vercel.link
   - +.vercel.live
   - +.vercel.pub
   - +.vercel.sh
@@ -631,7 +633,6 @@ payload:
   - +.yarnpkg.com
   - +.yogalayout.com
   - +.youtrack.cloud
-  - +.zed.dev
   - +.zeit-world.co.uk
   - +.zeit-world.com
   - +.zeit-world.net
@@ -659,10 +660,8 @@ payload:
   - cdn2.apple-mapkit.com
   - cdn3.apple-mapkit.com
   - cdn4.apple-mapkit.com
-  - copilot-proxy.githubusercontent.com
   - copilot-telemetry-service.githubusercontent.com
   - copilot-telemetry.githubusercontent.com
-  - copilot-workspace.githubnext.com
   - copilotprodattachments.blob.core.windows.net
   - crashlyticsreports-pa.googleapis.com
   - d29vzk4ow07wi7.cloudfront.net
@@ -697,8 +696,6 @@ payload:
   - github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
   - github-production-user-asset-6210df.s3.amazonaws.com
   - gitlab-assets.oss-cn-hongkong.aliyuncs.com
-  - homebrew.bintray.com
-  - nix-community.github.io
   - notary-submissions-prod.s3-accelerate.amazonaws.com
   - notary-submissions-prod.s3.us-west-2.amazonaws.com
   - p-events-delivery.akamaized.net

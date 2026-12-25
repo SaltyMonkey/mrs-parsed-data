@@ -119,7 +119,6 @@ payload:
   - +.appsmail.ru
   - +.apptracer.ru
   - +.apptrackpets.com
-  - +.arenda.yandex.ru
   - +.armgs.team
   - +.artel.watch
   - +.arteldoc.com
@@ -156,7 +155,6 @@ payload:
   - +.berizaryad.ru
   - +.beru.ru
   - +.best2pay.net
-  - +.bilet.nspk.ru
   - +.bitrix.info
   - +.bitrix24.com
   - +.bitrix24.net
@@ -241,6 +239,7 @@ payload:
   - +.de-rtnews.com
   - +.de-rtnews.net
   - +.delivery-club.ru
+  - +.delta-dubbing.online
   - +.dert.online
   - +.dert.site
   - +.dert.tech
@@ -302,9 +301,7 @@ payload:
   - +.edge.geo.kaspersky.com
   - +.edna.id
   - +.edna.io
-  - +.edu.tinkoff.ru
   - +.edu22.info
-  - +.education.tbank.ru
   - +.elama.ru
   - +.eligens.cl
   - +.eligens.com.br
@@ -598,7 +595,6 @@ payload:
   - +.metrika.yandex.com
   - +.metrika.yandex.net
   - +.metrika.yandex.ru
-  - +.metro.spb.ru
   - +.mfa.center
   - +.mindbox.cloud
   - +.mindbox.group
@@ -612,7 +608,6 @@ payload:
   - +.mobileicq.com
   - +.moex.com
   - +.more.tv
-  - +.mos.transport.vtb.ru
   - +.moscow
   - +.mosmetro.tech
   - +.movika.com
@@ -625,7 +620,6 @@ payload:
   - +.ms.vk.ru
   - +.mts-ws.net
   - +.murom.info
-  - +.mvideo.edna.io
   - +.mvk.com
   - +.my-manager-account.com
   - +.my.com
@@ -729,7 +723,6 @@ payload:
   - +.pixel.yandex.com
   - +.pixonic.com
   - +.pobeda.page
-  - +.podorozhnik.spb.ru
   - +.podryad.tv
   - +.polza.ai
   - +.popmechanic.io
@@ -884,7 +877,6 @@ payload:
   - +.sberbank.com
   - +.sbercloud.tech
   - +.sbermarketing.ru
-  - +.sberpro.vedomosti.ru
   - +.seclab.lat
   - +.selcdn.net
   - +.selectel.academy
@@ -943,8 +935,6 @@ payload:
   - +.sputniknews.com
   - +.srch-telemeter10.g.smailru.net
   - +.srv-hub.org
-  - +.st-ok-pts.cdn-vk.ru
-  - +.st-ok.cdn-vk.ru
   - +.stacks.vk-portal.net
   - +.standoff365.com
   - +.static-storage.net
@@ -975,7 +965,6 @@ payload:
   - +.target.vk.ru
   - +.targetads.io
   - +.tatar
-  - +.taxi.yandex.ru
   - +.taxiaid.org
   - +.taxiguru.org
   - +.taxitax.org
@@ -1016,7 +1005,6 @@ payload:
   - +.tracing-http.megamarket.tech
   - +.tracker-api.my.com
   - +.tracker.my.com
-  - +.transport.mos.ru
   - +.trbcdn.net
   - +.turbopages.org
   - +.tusco.ru

@@ -2,11 +2,9 @@ payload:
   - +.cdn-telegram.org
   - +.comments.app
   - +.contest.com
+  - +.fragment.com
   - +.graph.org
-  - +.legra.ph
-  - +.mbrx.app
   - +.quiz.directory
-  - +.stel.com
   - +.t.me
   - +.tdesktop.com
   - +.telega.one
@@ -16,10 +14,9 @@ payload:
   - +.telegram.me
   - +.telegram.org
   - +.telegram.space
-  - +.telegramdownload.com
   - +.telesco.pe
   - +.tg.dev
+  - +.ton.org
+  - +.toncenter.com
   - +.tx.me
   - +.usercontent.dev
-  - api.imem.app
-  - api.swiftgram.app
