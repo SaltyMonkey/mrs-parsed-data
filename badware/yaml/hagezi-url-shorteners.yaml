@@ -11,6 +11,7 @@ payload:
   - +.0a.sk
   - +.0a0.uk
   - +.0bs.de
+  - +.0cn.de
   - +.0i.is
   - +.0ln.eu
   - +.0ln.io
@@ -72,6 +73,7 @@ payload:
   - +.1in.me
   - +.1ink.info
   - +.1ir.org
+  - +.1kb.link
   - +.1kh.de
   - +.1l1.li
   - +.1link.in
@@ -1536,6 +1538,7 @@ payload:
   - +.cleanuri.com
   - +.clearstream.io
   - +.cleverlink.pro
+  - +.cli.co
   - +.cli.fm
   - +.cli.gs
   - +.cli.re
@@ -1624,7 +1627,6 @@ payload:
   - +.cme.sh
   - +.cml.lol
   - +.cmmr.me
-  - +.cmon.co
   - +.cmpct.xyz
   - +.cms.ms
   - +.cms.org.uk
@@ -1676,6 +1678,7 @@ payload:
   - +.convertcase.org
   - +.converterpanda.com
   - +.convertloom.com
+  - +.conviva.live
   - +.cookcenter.info
   - +.coop.uk
   - +.coopurl.com
@@ -1768,6 +1771,7 @@ payload:
   - +.curlm.in
   - +.curlmin.com
   - +.curryfielddistribution.com
+  - +.curt.link
   - +.curt.wiz.co
   - +.curts.me
   - +.curturl.net
@@ -2116,6 +2120,7 @@ payload:
   - +.dun.cx
   - +.duopro.io
   - +.durl.in
+  - +.durl.me
   - +.dus.im
   - +.dv.gd
   - +.dvlr.it
@@ -2128,7 +2133,6 @@ payload:
   - +.dwz.mk
   - +.dwz.nz
   - +.dwz.sh
-  - +.dwz.tax
   - +.dwz3.cn
   - +.dwz88.com
   - +.dwzhila.com
@@ -2382,7 +2386,6 @@ payload:
   - +.fa.by
   - +.fa.gd
   - +.facebookid.live
-  - +.faceboook-app.com
   - +.fal.cn
   - +.fam.ag
   - +.famu.cc
@@ -2414,6 +2417,7 @@ payload:
   - +.fbx.nz
   - +.fcacycling.bike
   - +.fce.gg
+  - +.fdsd.me
   - +.fe.games
   - +.fee.vn
   - +.feji.io
@@ -2951,6 +2955,7 @@ payload:
   - +.gourl.onl
   - +.gourl.us
   - +.govhub.me
+  - +.govote.gop
   - +.gowat.ch
   - +.gowedia.link
   - +.gpaylink.com
@@ -3881,6 +3886,7 @@ payload:
   - +.lb.cm
   - +.lbtw.tw
   - +.lc-s.co
+  - +.lc.chat
   - +.lc.cx
   - +.lc.net.br
   - +.lccs.ovh
@@ -4433,6 +4439,7 @@ payload:
   - +.lmt.co
   - +.lmt.sh
   - +.lmy.de
+  - +.ln-k.me
   - +.ln-s.ru
   - +.ln.run
   - +.ln24.ir
@@ -4519,6 +4526,7 @@ payload:
   - +.lorem.is
   - +.losangeles.daype.com
   - +.lou.ly
+  - +.love-url.com
   - +.lovelocals.us
   - +.lovinlit.co
   - +.low-5.com
@@ -4968,6 +4976,7 @@ payload:
   - +.mutual-office.com
   - +.muz.so
   - +.mv.my
+  - +.mv2.me
   - +.mv88.lat
   - +.mvmtwatch.co
   - +.mvs.tools
@@ -5235,6 +5244,7 @@ payload:
   - +.ntynak.com
   - +.nuak.org
   - +.nudge.us
+  - +.nuestro.link
   - +.nukwf.com
   - +.nullib.com
   - +.nullrefer.com
@@ -5291,6 +5301,7 @@ payload:
   - +.og1.in
   - +.ogori.one
   - +.ogqu.top
+  - +.ogy.de
   - +.oh.pn
   - +.ohmy.link
   - +.ohstitans.org
@@ -5409,6 +5420,7 @@ payload:
   - +.orb.fyi
   - +.orbe.me
   - +.ore.do
+  - +.oreil.ly
   - +.oriurl.com
   - +.orll.cc
   - +.orlo.uk
@@ -5551,6 +5563,7 @@ payload:
   - +.penjagaudara.com
   - +.pens.pe
   - +.peoplem.ag
+  - +.pep.si
   - +.peppy.link
   - +.peprolinbot.es
   - +.pepsi.co
@@ -5639,6 +5652,7 @@ payload:
   - +.pltx.org
   - +.plu.sh
   - +.plus.ly
+  - +.plush.link
   - +.plusking.ir
   - +.plxabay.net
   - +.ply.be
@@ -5764,6 +5778,7 @@ payload:
   - +.psys.uk
   - +.ptab.it
   - +.ptcko.com
+  - +.ptix.at
   - +.ptix.co
   - +.ptm.id
   - +.ptm.ro
@@ -5801,6 +5816,7 @@ payload:
   - +.pxl.fm
   - +.pxlcrv.co
   - +.pxlfy.me
+  - +.pxlme.me
   - +.pxs.cl
   - +.pxu.co
   - +.pxxbet.promo
@@ -5860,6 +5876,7 @@ payload:
   - +.qr.ae
   - +.qr.attps.fr
   - +.qr.codes
+  - +.qr.de
   - +.qr.dev.eg
   - +.qr.digi.tips
   - +.qr.io
@@ -5960,6 +5977,7 @@ payload:
   - +.quiturl.com
   - +.quiturl.net
   - +.qulixe.com
+  - +.qurrl.ink
   - +.qut.to
   - +.qutt.me
   - +.qutt.us
@@ -6156,6 +6174,7 @@ payload:
   - +.rfx.today
   - +.rgd.app
   - +.rgdyk.com
+  - +.rgister.net
   - +.rgl.nl
   - +.rh1.eu
   - +.rhlink.com
@@ -6206,6 +6225,7 @@ payload:
   - +.rotf.lol
   - +.rounash.com
   - +.routecontent.com
+  - +.rovid.it
   - +.rows.com
   - +.rozhl.as
   - +.rpd.ink
@@ -6266,6 +6286,7 @@ payload:
   - +.s.accupass.com
   - +.s.alkapida.com
   - +.s.apc.org
+  - +.s.biz.vn
   - +.s.block183.net
   - +.s.bnpb.go.id
   - +.s.bts-ev.de
@@ -6325,6 +6346,7 @@ payload:
   - +.s1o.co
   - +.s21.us
   - +.s223.me
+  - +.s23.us
   - +.s3r.io
   - +.s3vip.tw
   - +.s3w.net
@@ -6488,6 +6510,7 @@ payload:
   - +.sewei.top
   - +.sexy.jill.survive.from.the.monster
   - +.seylinks.com
+  - +.sf.direct
   - +.sf3c.tw
   - +.sfca.re
   - +.sfcne.ws
@@ -6724,6 +6747,7 @@ payload:
   - +.shortlink.net
   - +.shortlink.one
   - +.shortlink.sbs
+  - +.shortlink.store
   - +.shortlink.uk
   - +.shortlink1.com
   - +.shortlink88.xyz
@@ -6787,7 +6811,6 @@ payload:
   - +.shorts.codes
   - +.shortshare.app
   - +.shortslinks.com
-  - +.shortslinks.site
   - +.shortstat.com
   - +.shortster.net
   - +.shortswitch.com
@@ -7017,12 +7040,14 @@ payload:
   - +.sla.link
   - +.slamfootball.com
   - +.slas.in
+  - +.slate.me
   - +.slby.ir
   - +.sld.one
   - +.slecastle.com
   - +.slice-url.vercel.app
   - +.slice.partners
   - +.slidesha.re
+  - +.sliml.ink
   - +.slimlink.com
   - +.slims.us
   - +.slimu.in
@@ -7534,7 +7559,6 @@ payload:
   - +.terijoss.com
   - +.tetherlink.us
   - +.texas-lands.org
-  - +.texas88vvip.org
   - +.texn.cc
   - +.text2reach.lv
   - +.textapproved.com
@@ -7971,7 +7995,6 @@ payload:
   - +.turnonthesubtitles.org
   - +.turo.us
   - +.turtl.ink
-  - +.turtlink.com
   - +.tuskqr.com
   - +.tvdg.io
   - +.tvote.org
@@ -8006,6 +8029,7 @@ payload:
   - +.txdl.top
   - +.txeduofficial.com
   - +.txpl.us
+  - +.txt.gop
   - +.txtpass.com
   - +.txul.cn
   - +.ty.gy
@@ -8112,6 +8136,7 @@ payload:
   - +.unim.ma
   - +.unimma.link
   - +.unipapa.co
+  - +.unisg.link
   - +.united-links.com
   - +.uniurl.net
   - +.univ-stmik.com
@@ -8120,6 +8145,7 @@ payload:
   - +.unlink.fr
   - +.unlockflowurls.com
   - +.unnajd.com
+  - +.uno.pm
   - +.unp.my.id
   - +.unsololink.com
   - +.unsp1ash.net
@@ -8581,7 +8607,9 @@ payload:
   - +.vet.so
   - +.vfjiz.com
   - +.vfom.cc
+  - +.vftr.co
   - +.vgg.gg
+  - +.vgn.am
   - +.vgn.me
   - +.vgnx.co
   - +.vhs.link
@@ -8597,7 +8625,6 @@ payload:
   - +.vid4u.net
   - +.videos.pbi.tools
   - +.videyx.fun
-  - +.vidmy.fun
   - +.vidzsb.com
   - +.view.helpline-app.com
   - +.view.page
@@ -8705,6 +8732,7 @@ payload:
   - +.vvd.bz
   - +.vvd.im
   - +.vvl.fm
+  - +.vvld.in
   - +.vvnt.co
   - +.vvt.am
   - +.vx.am
@@ -8920,7 +8948,6 @@ payload:
   - +.wts3.smhi.se
   - +.wu.cz
   - +.wu.vc
-  - +.wun.io
   - +.wuniw.com
   - +.wurlie.net
   - +.wurlz.com
@@ -9013,7 +9040,6 @@ payload:
   - +.xoxourl.com
   - +.xozap.com
   - +.xplinks.com
-  - +.xpol.com.tr
   - +.xpr.li
   - +.xprt.re
   - +.xqr.ai
@@ -9057,6 +9083,7 @@ payload:
   - +.y.ahoo.it
   - +.y.prfd.aero
   - +.y.stadtfabrikanten.org
+  - +.y0.hu
   - +.y0utu.be
   - +.y2.nz
   - +.y2u.be
@@ -9092,7 +9119,6 @@ payload:
   - +.yesb.app
   - +.yex.tt
   - +.yfrog.com
-  - +.yh6.us
   - +.yh9.page
   - +.yhoo.it
   - +.yhqapp.com
@@ -9270,7 +9296,6 @@ payload:
   - +.zlra.co
   - +.zlw.re
   - +.zlwpq.com
-  - +.zmfcxr.srnky.com
   - +.znip.ee
   - +.znly.in
   - +.znt.bz
@@ -9328,6 +9353,7 @@ payload:
   - +.zynexly.com
   - +.zynga.my
   - +.zyp.to
+  - +.zyva.org
   - +.zywv.us
   - +.zz-tw.co
   - +.zz.gd
