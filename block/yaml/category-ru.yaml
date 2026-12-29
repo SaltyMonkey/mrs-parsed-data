@@ -576,6 +576,7 @@ payload:
   - +.mcc250.pub.3gppnetwork.org
   - +.mcs.st
   - +.mdr.ksn.kaspersky-labs.com
+  - +.mediascope.net
   - +.mediumquality.ru
   - +.medrocket.me
   - +.medsi.com
@@ -994,6 +995,7 @@ payload:
   - +.tinkoffmobile.com
   - +.tips.tips
   - +.tiwi.pro
+  - +.tns-counter.ru
   - +.tochka-tech.com
   - +.tochka.com
   - +.tok.media
@@ -1191,6 +1193,8 @@ payload:
   - +.ya.cc
   - +.ya.ru
   - +.yadi.sk
+  - +.yadro.com
+  - +.yadro.ru
   - +.yads.tech
   - +.yaklass.ru
   - +.yandex
