@@ -6,6 +6,7 @@ payload:
   - +.aadrm.com
   - +.aggresmart.com
   - +.apihub-internal.cn
+  - +.applicationinsights.azure.com
   - +.appserviceenvironment.cn
   - +.azchcdna.com
   - +.azchcdnb.com
@@ -73,6 +74,7 @@ payload:
   - +.azurecosmosdb.net
   - +.azurecr-test.cn
   - +.azurecr.cn
+  - +.azurecr.io
   - +.azuredatabricks.net
   - +.azuredevopslaunch.com
   - +.azuredigitaltwin.com
@@ -115,7 +117,7 @@ payload:
   - +.devopsms.com
   - +.gotcosmos.com
   - +.hdinsightservices.cn
-  - +.in.applicationinsights.azure.com
+  - +.int-azure-api.net
   - +.management-azure-devices-int.net
   - +.management-azure-devices-provisioning.cn
   - +.management-azure-devices.cn
@@ -151,5 +153,3 @@ payload:
   - +.windowsazurestatus.cn
   - azure.microsoft.com
   - azuremarketplace.microsoft.com
-  - dc.applicationinsights.azure.com
-  - live.applicationinsights.azure.com

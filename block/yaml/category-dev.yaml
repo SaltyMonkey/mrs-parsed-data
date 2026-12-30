@@ -34,6 +34,7 @@ payload:
   - +.askubuntu.com
   - +.atom.io
   - +.atscaleconference.com
+  - +.azurecr.cn
   - +.azurecr.io
   - +.badgen.net
   - +.bintray.com
@@ -706,6 +707,8 @@ payload:
   - psg-int-eastus.cloudapp.net
   - rink.hockeyapp.net
   - rt.services.visualstudio.com
+  - stats.wordpress.com
+  - stats.wp.com
   - sundry-star-net-geo.trafficmanager.net
   - update.crashlytics.com
   - vscode-sync-insiders.trafficmanager.net

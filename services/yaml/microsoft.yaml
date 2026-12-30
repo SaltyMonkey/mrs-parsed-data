@@ -15,6 +15,7 @@ payload:
   - +.apihub-internal.cn
   - +.apisof.net
   - +.appcenter.ms
+  - +.applicationinsights.azure.com
   - +.applicationinsights.io
   - +.applicationinsights.net
   - +.appserviceenvironment.cn
@@ -88,6 +89,7 @@ payload:
   - +.azurecosmosdb.net
   - +.azurecr-test.cn
   - +.azurecr.cn
+  - +.azurecr.io
   - +.azuredatabricks.net
   - +.azuredevopslaunch.com
   - +.azuredigitaltwin.com
@@ -247,9 +249,9 @@ payload:
   - +.ie8.co
   - +.ie9.com
   - +.imaginecup.pl
-  - +.in.applicationinsights.azure.com
   - +.ingads.com
   - +.insiderdevtour.com
+  - +.int-azure-api.net
   - +.internetexplorer.co
   - +.internetexplorer.com
   - +.intunewiki.com
@@ -601,6 +603,7 @@ payload:
   - +.what-fan.net
   - +.windows
   - +.windows-int.net
+  - +.windows-ppe.net
   - +.windows.com
   - +.windows.net
   - +.windows.nl
@@ -653,7 +656,6 @@ payload:
   - copilot-telemetry-service.githubusercontent.com
   - copilot-telemetry.githubusercontent.com
   - ctldl.windowsupdate.com
-  - dc.applicationinsights.azure.com
   - dc.services.visualstudio.com
   - developer.microsoft.com
   - download.microsoft.com
@@ -674,7 +676,6 @@ payload:
   - itacademyuat.download.prss.microsoft.com
   - lex.download.prss.microsoft.com
   - lexuat.download.prss.microsoft.com
-  - live.applicationinsights.azure.com
   - mbs.download.prss.microsoft.com
   - mpnbenefits.download.prss.microsoft.com
   - mpnbenefitsrtl.download.prss.microsoft.com
